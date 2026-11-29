@@ -1,7 +1,77 @@
 {
   "month": "2026-11",
-  "count": 553,
+  "count": 558,
   "items": [
+    {
+      "id": "64fff85c524a",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "url": "https://lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-29T13:31:32.000Z",
+      "firstSeenAt": "2026-11-29T14:27:56.185Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7397092a54fc",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-11-28T22:39:20Z",
+      "firstSeenAt": "2026-11-29T14:27:56.185Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "85 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50682897"
+    },
+    {
+      "id": "74744ab21ec3",
+      "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+      "url": "https://lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-28T21:00:32.000Z",
+      "firstSeenAt": "2026-11-29T14:27:56.185Z",
+      "roles": [
+        "pm",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Community Wisdom 307",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "71c7aad5f1d4",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "firstSeenAt": "2026-11-29T14:27:56.185Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most…",
+      "summaryBy": "feed"
+    },
     {
       "id": "00b58e4385b8",
       "title": "Claude Code sabotage: preliminary benchmarking",
@@ -20,6 +90,23 @@
       "summary": "158 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50676390"
+    },
+    {
+      "id": "c1554ceee74e",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "firstSeenAt": "2026-11-29T14:27:56.185Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "summaryBy": "feed"
     },
     {
       "id": "8850a83cf6f1",
