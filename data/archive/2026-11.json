@@ -1,7 +1,199 @@
 {
   "month": "2026-11",
-  "count": 580,
+  "count": 598,
   "items": [
+    {
+      "id": "0e3bf56e0ae9",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-11-30T22:55:32Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "800 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50707834"
+    },
+    {
+      "id": "a68102d216c5",
+      "title": "Claude Code Action v1.0.291",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.291",
+      "sourceId": "claude-code-action-releases",
+      "sourceName": "Claude Code Action releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-11-30T22:33:25.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Full Changelog: v1.0.290...v1.0.291",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c13aec133dbe",
+      "title": "Claude Code v2.1.333",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-11-30T22:30:49.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e093bb0035b6",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "022ac7a78f7e",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-30T22:02:40.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "806a7ddd101f",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "177193510e3d",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f4035bcc72c4",
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "url": "https://theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-11-30T18:46:45Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "55 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50704044"
+    },
+    {
+      "id": "a404d4615ff2",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f8260f9d76ef",
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "url": "https://cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-11-30T17:23:22Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "50 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50702803"
+    },
+    {
+      "id": "bfe2889e22df",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "summaryBy": "feed"
+    },
     {
       "id": "4dbb5820bd85",
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
@@ -35,6 +227,24 @@
       "tagMethod": "source",
       "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
       "summaryBy": "feed"
+    },
+    {
+      "id": "9e4c0a3ae723",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-11-30T15:41:36Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "556 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50701252"
     },
     {
       "id": "a034944dd9a6",
@@ -195,6 +405,24 @@
       "discussionUrl": "https://news.ycombinator.com/item?id=50698797"
     },
     {
+      "id": "189dab13ed7e",
+      "title": "We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-30-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-11-30T12:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "In Claude Managed Agents, update each agent that sets speed: \"fast\" on Claude Opus 4.8 (see Update semantics). We’ve removed fast mode for Claude Opus 4.8. (+3 more)",
+      "summaryBy": "feed"
+    },
+    {
       "id": "3032eb2f1af8",
       "title": "Edge AI in wonderland",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
@@ -209,6 +437,40 @@
       ],
       "tagMethod": "source",
       "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "56ed04547c65",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "42e75c4eeacc",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "summaryBy": "feed"
     },
     {
@@ -244,6 +506,23 @@
       ],
       "tagMethod": "rules",
       "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e1c113cf7eac",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "summaryBy": "feed"
     },
     {
@@ -1167,6 +1446,23 @@
       ],
       "tagMethod": "source",
       "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8a2a155f0c1c",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-11-25T16:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
       "summaryBy": "feed"
     },
     {
@@ -4114,6 +4410,24 @@
       "summary": "97 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50536565"
+    },
+    {
+      "id": "b1f39fd1b458",
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-11-17T18:29:29.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "qa",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
     },
     {
       "id": "dfa52e89374f",

@@ -1,0 +1,509 @@
+{
+  "month": "2026-12",
+  "count": 29,
+  "items": [
+    {
+      "id": "43877257e4a7",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-02T00:02:51.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 1, 2026 — Amazon, the open frontier lab?",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "10f701649ddc",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T23:59:01.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4f80eabfbcf5",
+      "title": "Claude Code Action v1.0.292",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.292",
+      "sourceId": "claude-code-action-releases",
+      "sourceName": "Claude Code Action releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-01T22:20:02.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Full Changelog: v1.0.291...v1.0.292",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "33cf1593c0e6",
+      "title": "Claude Code v2.1.334",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-01T22:12:28.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#107237) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "448a56e6f1fe",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T21:53:09.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e0c5c7bb92c3",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T20:48:54.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8b8a419f005f",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T20:18:12.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a5034772d4c5",
+      "title": "Playwright v1.65.2",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2",
+      "sourceId": "playwright-releases",
+      "sourceName": "Playwright releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-01T19:43:07.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Bug Fixes #44468 chore(deps): bump dependencies with advisories",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ec551e2fe6c7",
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+      "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
+      "sourceId": "dotnet-blog",
+      "sourceName": ".NET Blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-01T18:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Build a .NET agent that uses Microsoft-Decision-1.1 to classify support tickets, return typed results, and run in Microsoft Foundry Hosted Agents without a conversational model. The post Build a .NET decision agent with Microsoft Agent Framework and Foundry appeared first on .NET Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "fc6732726615",
+      "title": "Laravel, reimagined in Rust: The fastest full-stack framework in the world",
+      "url": "https://laravel.com/rust",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-01T17:39:16Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "63 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50718151"
+    },
+    {
+      "id": "05fede586002",
+      "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+      "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga",
+      "sourceId": "semantic-kernel-blog",
+      "sourceName": "Semantic Kernel & Agent Framework",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-01T16:49:06.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Explore the five core engineering design decisions behind the GA release of the Durable Extension for Microsoft Agent Framework in .NET and Python: Schema 2.0.0 state separation, sealed history ownership, automatic byte-budgeted retention, zero-downtime v1-to-v2 rolling upgrades, and unified DTS Dashboard observability. The post Engineering Durable AI Agents for Production: Design Decisions…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "574d73863e27",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "61444d911f5b",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-01T16:27:59Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "317 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50717029"
+    },
+    {
+      "id": "33b211b9deed",
+      "title": "Inside Ramp's AI Transformation",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T16:17:11.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5227694e899f",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T16:10:18.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX &mdash; Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8ce253a3f85c",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "9481c9bad7bc",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d8c1c57edd92",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-01T15:41:50Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "431 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50716345"
+    },
+    {
+      "id": "121b8cf442b3",
+      "title": "Cypress v16.5.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.5.0",
+      "sourceId": "cypress-releases",
+      "sourceName": "Cypress releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-01T15:33:18.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Changelog: https://docs.cypress.io/app/references/changelog#16-5-0",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "85992c1e6a26",
+      "title": "AI Testing, Why Passing Once Is Not Enough with Imran Ali",
+      "url": "https://testguild.com/podcast/a614-imran",
+      "sourceId": "testguild",
+      "sourceName": "TestGuild",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T15:07:15.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "About This Episode: AI is in production everywhere, but is anyone actually testing it properly? In this episode, Joe Colantonio […]",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3c1fd5dd61d4",
+      "title": "Which parts of your app deserve the most testing?",
+      "url": "https://cypress.io/blog/which-parts-of-your-app-deserve-the-most-testing",
+      "sourceId": "cypress-blog",
+      "sourceName": "Cypress blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-01T14:51:36.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "No team can test everything. The parts of your app that deserve the most testing are the ones where a failure would cost the most, across what users judge and what they assume. Learn how to find them, surface by surface.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "04452c5d047a",
+      "title": "How do you know what to ask AI",
+      "url": "https://bensbites.com/p/how-do-you-know-what-to-ask-ai",
+      "sourceId": "bens-bites",
+      "sourceName": "Ben's Bites",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-01T14:03:50.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Nobody taught us how to Google",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c8300b763e66",
+      "title": "Be brief. Be brilliant. Be gone.",
+      "url": "https://lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T14:03:50.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "How to communicate effectively to executives in high-stakes situations",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5a73f2f7e635",
+      "title": "Clarity - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://producttalk.org/clarity-all-things-product-podcast-with-teresa-torres-petra-wille",
+      "sourceId": "product-talk",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen to this episode on: Spotify | Apple Podcasts When everything is changing at once, what’s the one thing a leader actually owes their team? Clarity. Recorded at the tail end of annual planning season, this episode has Petra Wille and Teresa Torres comparing notes on what they saw",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "188eb18a9cc1",
+      "title": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-1-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4f6cf3977322",
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-01T02:30:07Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "59 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50710011"
+    },
+    {
+      "id": "1ece534181ca",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-01T00:04:32.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "53ca5b09ced5",
+      "title": "A month with JavaScript off by default",
+      "url": "https://javascriptweekly.com/issues/813",
+      "sourceId": "javascript-weekly",
+      "sourceName": "JavaScript Weekly",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "#​813 — December 1, 2026 Read on the Web JavaScript Weekly Which JavaScript Table Library Should You Use? — Needing a table for his dataset service, Rufus spun up nine examples to weigh up his options (one as a plain and eight using libraries like AG Grid and TanStack Table). You can see/play with them all here, as well as see the code and performance results of each when tested with up to 500K…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "85662572f7ff",
+      "title": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+      "url": "https://tldr.tech/ai/2026-12-01",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "firstSeenAt": "2026-12-02T00:07:08.515Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    }
+  ]
+}
