@@ -1,7 +1,234 @@
 {
   "month": "2026-12",
-  "count": 94,
+  "count": 108,
   "items": [
+    {
+      "id": "734b28b978bc",
+      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+      "url": "https://lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-06T13:31:28.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c30945aff533",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "9c5bc6e00716",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-06T00:06:27Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "108 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50779417"
+    },
+    {
+      "id": "34ef841fbb5f",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e16c38dca032",
+      "title": "Claude Code Action v1.0.296",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.296",
+      "sourceId": "claude-code-action-releases",
+      "sourceName": "Claude Code Action releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-05T23:25:30.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's Changed Other changes Update dependencies with published advisories by @mhegazy in #2131 Restore config with the base branch's .gitattributes by @mhegazy in #2132 Keep Claude's file tools out of Mix's home directory by @mhegazy in #2135 Full Changelog: v1.0.295...v1.0.296",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4067f4c7924d",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-05T23:13:03Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "259 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50778976"
+    },
+    {
+      "id": "a388511cbc44",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3cf354dfaac5",
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-05T20:43:01Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "377 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50777628"
+    },
+    {
+      "id": "9ed20d42d186",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "440604f31682",
+      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "url": "https://lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-05T17:02:08.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Community Wisdom 308",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a383c755445d",
+      "title": "Fragments: December 5",
+      "url": "https://martinfowler.com/fragments/2026-12-05.html",
+      "sourceId": "martin-fowler",
+      "sourceName": "Martin Fowler",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-05T14:40:00.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "dd698acc72be",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-05T14:04:26Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "160 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773686"
+    },
+    {
+      "id": "cf520d8e4c13",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://anthropic.com/news/joint-statement-cryptography",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775658"
+    },
     {
       "id": "c7f27c3cd858",
       "title": "Quoting Lawrence Lessig",
@@ -278,6 +505,25 @@
       "tagMethod": "source",
       "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
       "summaryBy": "feed"
+    },
+    {
+      "id": "a080ae5ee1c8",
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://youtube.com/watch?v=-1AajkwngqM",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-04T01:36:36Z",
+      "firstSeenAt": "2026-12-06T14:36:31.895Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "144 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50755200"
     },
     {
       "id": "00183b004892",
