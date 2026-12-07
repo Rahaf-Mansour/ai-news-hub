@@ -1,7 +1,214 @@
 {
   "month": "2026-12",
-  "count": 108,
+  "count": 122,
   "items": [
+    {
+      "id": "2f9ccdae5d65",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f285cbde6311",
+      "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+      "url": "https://lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-07T16:01:47.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7db9117a0237",
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai",
+      "sourceId": "import-ai",
+      "sourceName": "Import AI (Jack Clark)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark […]",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "9cd3aac79530",
+      "title": "Chs. 14 & 15: Start Small and Iterate",
+      "url": "https://producttalk.org/chs-14-15-start-small-and-iterate",
+      "sourceId": "product-talk",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "We made it! After a full year of reading Continuous Discovery Habits together, we've arrived at the final month of our book club. This December, we're reading the book's closing chapters—a powerful reminder that while this book may be ending, your continuous",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "6d78b050a551",
+      "title": "How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)",
+      "url": "https://lennysnewsletter.com/p/how-two-basketball-coaches-built",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-07T13:02:54.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "claude",
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "Watch now (41 mins) | 🎙️ Hoopsalytics co-founders Bill Dettering and Mike Murphy show how their AI assistant coach turns box scores into game summaries, lineup recommendations, and shooting reports",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "509ff84f842d",
+      "title": "Next.js v16.5.1",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1",
+      "sourceId": "nextjs-releases",
+      "sourceName": "Next.js releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-07T11:56:17.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "v16.5.1",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c8e49425675e",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "40bcf391c440",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "eb73a2eaaa82",
+      "title": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+      "url": "https://tldr.tech/ai/2026-12-07",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "597141b7e5cc",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-06T22:53:09Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "claude",
+        "qa"
+      ],
+      "tagMethod": "rules",
+      "summary": "543 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50788769"
+    },
+    {
+      "id": "0065d752cf56",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-06T21:52:58.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "A systems thinking approach to AI Engineering",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8f1c82b2bf35",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-06T21:40:29.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "rules",
+      "summary": "Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+      "summaryBy": "feed"
+    },
     {
       "id": "734b28b978bc",
       "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
@@ -17,6 +224,23 @@
       ],
       "tagMethod": "source",
       "summary": "Listen now (94 mins) | Jack Gaul on why forward deployed engineering is the fastest-growing role in tech",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4889ad4e5a3e",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "summaryBy": "feed"
     },
     {
@@ -175,6 +399,24 @@
       "tagMethod": "source",
       "summary": "Community Wisdom 308",
       "summaryBy": "feed"
+    },
+    {
+      "id": "e46dffe41dff",
+      "title": "Nepotism at Anthropic",
+      "url": "https://reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-05T15:16:06Z",
+      "firstSeenAt": "2026-12-07T17:24:05.530Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "51 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50774350"
     },
     {
       "id": "a383c755445d",
