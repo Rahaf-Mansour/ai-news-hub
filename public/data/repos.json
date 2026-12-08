@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:24:05.530Z",
+  "generatedAt": "2026-12-08T16:59:40.937Z",
   "repos": [
     {
       "fullName": "anthropics/claude-code",
@@ -9,11 +9,11 @@
       ],
       "why": "Watch the CHANGELOG and issues: the fastest signal of Claude Code feature changes.",
       "url": "https://github.com/anthropics/claude-code",
-      "stars": 158416,
-      "lastCommit": "2026-12-06T20:30:27Z",
+      "stars": 158507,
+      "lastCommit": "2026-12-08T15:19:13Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "anthropics/skills",
@@ -24,11 +24,11 @@
       ],
       "why": "Official Agent Skills, including docx/pdf/pptx/xlsx: the template for writing your own.",
       "url": "https://github.com/anthropics/skills",
-      "stars": 205443,
+      "stars": 205812,
       "lastCommit": "2026-12-04T17:29:03Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "anthropics/claude-cookbooks",
@@ -38,11 +38,11 @@
       ],
       "why": "Official notebooks for tool use, caching, sub-agents, skills and memory.",
       "url": "https://github.com/anthropics/claude-cookbooks",
-      "stars": 55808,
+      "stars": 55841,
       "lastCommit": "2026-11-20T22:16:45Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "anthropics/claude-code-action",
@@ -53,11 +53,11 @@
       ],
       "why": "Official GitHub Action: mention @claude on a PR or issue for reviews and fixes.",
       "url": "https://github.com/anthropics/claude-code-action",
-      "stars": 10230,
-      "lastCommit": "2026-12-05T23:25:40Z",
+      "stars": 10244,
+      "lastCommit": "2026-12-08T16:37:45Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "anthropics/prompt-eng-interactive-tutorial",
@@ -68,11 +68,11 @@
       ],
       "why": "Hands-on prompt engineering course from Anthropic; a good first week.",
       "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
-      "stars": 40298,
+      "stars": 40331,
       "lastCommit": "2026-08-28T05:31:39Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "anthropics/courses",
@@ -82,11 +82,11 @@
       ],
       "why": "API fundamentals through prompt evaluation. Still useful as reference.",
       "url": "https://github.com/anthropics/courses",
-      "stars": 23641,
+      "stars": 23643,
       "lastCommit": "2026-08-28T09:37:03Z",
       "archived": true,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "hesreallyhim/awesome-claude-code",
@@ -96,11 +96,11 @@
       ],
       "why": "The main Claude Code resource list: skills, hooks, agents and tooling.",
       "url": "https://github.com/hesreallyhim/awesome-claude-code",
-      "stars": 59562,
-      "lastCommit": "2026-12-07T15:06:45Z",
+      "stars": 59652,
+      "lastCommit": "2026-12-08T15:06:30Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "dair-ai/Prompt-Engineering-Guide",
@@ -111,11 +111,11 @@
       ],
       "why": "Neutral encyclopedia of prompting, context engineering, RAG and agents.",
       "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
-      "stars": 80628,
+      "stars": 80648,
       "lastCommit": "2026-03-11T20:09:13Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "microsoft/playwright-mcp",
@@ -125,11 +125,11 @@
       ],
       "why": "De facto way to give an agent a browser through the accessibility tree, not screenshots.",
       "url": "https://github.com/microsoft/playwright-mcp",
-      "stars": 40675,
-      "lastCommit": "2026-12-07T17:05:28Z",
+      "stars": 40778,
+      "lastCommit": "2026-12-07T22:30:17Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "microsoft/playwright-cli",
@@ -139,11 +139,11 @@
       ],
       "why": "Microsoft now recommends it over MCP for coding agents: far fewer tokens per session.",
       "url": "https://github.com/microsoft/playwright-cli",
-      "stars": 15696,
-      "lastCommit": "2026-12-07T09:31:05Z",
+      "stars": 15720,
+      "lastCommit": "2026-12-07T22:27:34Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "browserbase/stagehand",
@@ -152,11 +152,11 @@
       ],
       "why": "TypeScript act() / extract() / observe() on a CDP driver; closest to a Cypress mindset.",
       "url": "https://github.com/browserbase/stagehand",
-      "stars": 26283,
-      "lastCommit": "2026-12-07T01:47:15Z",
+      "stars": 26287,
+      "lastCommit": "2026-12-08T02:15:23Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "browser-use/browser-use",
@@ -165,11 +165,11 @@
       ],
       "why": "Most-starred AI browser agent (Python). An autonomous loop, not deterministic tests.",
       "url": "https://github.com/browser-use/browser-use",
-      "stars": 122970,
-      "lastCommit": "2026-12-07T15:00:32Z",
+      "stars": 123048,
+      "lastCommit": "2026-12-07T17:30:46Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "promptfoo/promptfoo",
@@ -179,11 +179,11 @@
       ],
       "why": "YAML evals and red-teaming for LLM features: QA for the AI you ship.",
       "url": "https://github.com/promptfoo/promptfoo",
-      "stars": 28112,
-      "lastCommit": "2026-12-07T17:23:44Z",
+      "stars": 28141,
+      "lastCommit": "2026-12-08T16:43:54Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "confident-ai/deepeval",
@@ -192,11 +192,11 @@
       ],
       "why": "pytest-style LLM evaluation with 50+ metrics; compare with promptfoo.",
       "url": "https://github.com/confident-ai/deepeval",
-      "stars": 19948,
+      "stars": 20035,
       "lastCommit": "2026-12-04T21:34:49Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "qodo-ai/qodo-cover",
@@ -207,11 +207,11 @@
       "why": "AI unit-test generation aimed at raising coverage in CI.",
       "note": "AGPL-3.0 license",
       "url": "https://github.com/qodo-ai/qodo-cover",
-      "stars": 5691,
+      "stars": 5690,
       "lastCommit": "2026-04-05T12:27:16Z",
       "archived": false,
       "license": "AGPL-3.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "tugkanboz/awesome-ai-testing",
@@ -224,7 +224,7 @@
       "lastCommit": "2026-11-25T08:55:50Z",
       "archived": false,
       "license": "CC0-1.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "microsoft/semantic-kernel",
@@ -234,11 +234,11 @@
       ],
       "why": "Microsoft’s SDK for adding LLMs to C#, Python and Java apps: plugins, planners and memory.",
       "url": "https://github.com/microsoft/semantic-kernel",
-      "stars": 28850,
-      "lastCommit": "2026-12-04T20:16:11Z",
+      "stars": 28855,
+      "lastCommit": "2026-12-08T15:20:00Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "microsoft/agent-framework",
@@ -248,11 +248,11 @@
       ],
       "why": "Microsoft’s framework for single and multi-agent apps in .NET and Python; the successor path for Semantic Kernel agents.",
       "url": "https://github.com/microsoft/agent-framework",
-      "stars": 202,
-      "lastCommit": "2026-12-07T17:17:14Z",
+      "stars": 227,
+      "lastCommit": "2026-12-08T16:54:28Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "dotnet/extensions",
@@ -261,11 +261,11 @@
       ],
       "why": "Home of Microsoft.Extensions.AI: one IChatClient abstraction over model providers for .NET.",
       "url": "https://github.com/dotnet/extensions",
-      "stars": 3288,
-      "lastCommit": "2026-12-07T12:21:31Z",
+      "stars": 3290,
+      "lastCommit": "2026-12-08T15:03:23Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "modelcontextprotocol/csharp-sdk",
@@ -276,11 +276,11 @@
       ],
       "why": "Official C# SDK for MCP servers and clients, maintained with Microsoft.",
       "url": "https://github.com/modelcontextprotocol/csharp-sdk",
-      "stars": 4678,
-      "lastCommit": "2026-12-07T06:36:36Z",
+      "stars": 4680,
+      "lastCommit": "2026-12-07T19:23:31Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "spring-projects/spring-ai",
@@ -293,7 +293,7 @@
       "lastCommit": "2026-12-04T19:26:50Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "vercel/ai",
@@ -303,11 +303,11 @@
       ],
       "why": "The AI SDK: streaming, tool calling and structured output in TypeScript, with React hooks for the UI.",
       "url": "https://github.com/vercel/ai",
-      "stars": 28431,
-      "lastCommit": "2026-12-07T17:04:39Z",
+      "stars": 28443,
+      "lastCommit": "2026-12-08T16:59:27Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "mastra-ai/mastra",
@@ -317,11 +317,11 @@
       ],
       "why": "TypeScript framework for agents, workflows, RAG and evals that fits next to a Node backend.",
       "url": "https://github.com/mastra-ai/mastra",
-      "stars": 30062,
-      "lastCommit": "2026-12-07T17:21:26Z",
+      "stars": 30088,
+      "lastCommit": "2026-12-08T16:54:33Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "langchain-ai/langchainjs",
@@ -331,11 +331,11 @@
       ],
       "why": "LangChain for JS/TS: many integrations; compare its abstractions with the AI SDK before choosing.",
       "url": "https://github.com/langchain-ai/langchainjs",
-      "stars": 18387,
-      "lastCommit": "2026-12-07T16:48:34Z",
+      "stars": 18391,
+      "lastCommit": "2026-12-08T16:58:40Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "modelcontextprotocol/typescript-sdk",
@@ -346,11 +346,11 @@
       ],
       "why": "Official SDK for writing MCP servers and clients in TypeScript, e.g. to expose your API to Claude.",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk",
-      "stars": 13885,
-      "lastCommit": "2026-11-30T13:52:16Z",
+      "stars": 13887,
+      "lastCommit": "2026-12-08T15:44:58Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "pgvector/pgvector",
@@ -359,11 +359,11 @@
       ],
       "why": "Vector search inside Postgres: RAG without adding a separate vector database.",
       "url": "https://github.com/pgvector/pgvector",
-      "stars": 23954,
-      "lastCommit": "2026-12-07T12:18:40Z",
+      "stars": 23968,
+      "lastCommit": "2026-12-08T09:55:16Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "phuryn/pm-skills",
@@ -372,11 +372,11 @@
       ],
       "why": "65+ PM skills and chained workflows (PRDs, discovery, OKRs, launch) as Claude plugins.",
       "url": "https://github.com/phuryn/pm-skills",
-      "stars": 28595,
+      "stars": 28627,
       "lastCommit": "2026-11-08T23:10:04Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "deanpeters/Product-Manager-Skills",
@@ -386,11 +386,11 @@
       "why": "Skills that do PM work and coach you on the frameworks behind it.",
       "note": "CC BY-NC-SA 4.0: non-commercial use only",
       "url": "https://github.com/deanpeters/Product-Manager-Skills",
-      "stars": 8300,
+      "stars": 8306,
       "lastCommit": "2026-12-07T11:21:22Z",
       "archived": false,
       "license": null,
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "dend/awesome-product-management",
@@ -399,11 +399,11 @@
       ],
       "why": "Solid general PM reading list to pair with the AI-specific ones.",
       "url": "https://github.com/dend/awesome-product-management",
-      "stars": 2492,
+      "stars": 2493,
       "lastCommit": "2026-11-07T22:12:37Z",
       "archived": false,
       "license": "CC0-1.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "The-PR-Agent/pr-agent",
@@ -413,11 +413,11 @@
       ],
       "why": "Open-source AI PR reviewer for GitHub, GitLab, Bitbucket and Azure DevOps.",
       "url": "https://github.com/The-PR-Agent/pr-agent",
-      "stars": 16936,
-      "lastCommit": "2026-12-05T16:25:23Z",
+      "stars": 16956,
+      "lastCommit": "2026-12-07T23:16:01Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "anomalyco/opencode",
@@ -426,11 +426,11 @@
       ],
       "why": "Most-starred open terminal agent; model-agnostic, a reference for multi-provider design.",
       "url": "https://github.com/anomalyco/opencode",
-      "stars": 231594,
-      "lastCommit": "2026-12-07T17:08:41Z",
+      "stars": 231815,
+      "lastCommit": "2026-12-08T16:59:17Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "openai/codex",
@@ -439,11 +439,11 @@
       ],
       "why": "OpenAI's terminal agent; its sandboxing approach is worth comparing.",
       "url": "https://github.com/openai/codex",
-      "stars": 137529,
-      "lastCommit": "2026-12-07T17:11:36Z",
+      "stars": 137642,
+      "lastCommit": "2026-12-08T16:57:58Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "google-gemini/gemini-cli",
@@ -452,11 +452,11 @@
       ],
       "why": "Free tier makes it easy to compare against Claude Code.",
       "url": "https://github.com/google-gemini/gemini-cli",
-      "stars": 109741,
-      "lastCommit": "2026-12-07T09:44:56Z",
+      "stars": 109771,
+      "lastCommit": "2026-12-08T01:39:05Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "cline/cline",
@@ -465,11 +465,11 @@
       ],
       "why": "VS Code-native agent that asks permission at each step.",
       "url": "https://github.com/cline/cline",
-      "stars": 72103,
-      "lastCommit": "2026-12-07T05:14:20Z",
+      "stars": 72119,
+      "lastCommit": "2026-12-08T16:26:20Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "Aider-AI/aider",
@@ -478,11 +478,11 @@
       ],
       "why": "Best git hygiene: every AI change is its own reviewable commit.",
       "url": "https://github.com/Aider-AI/aider",
-      "stars": 50388,
+      "stars": 50402,
       "lastCommit": "2026-05-22T14:02:20Z",
       "archived": false,
       "license": "Apache-2.0",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "OpenHands/OpenHands",
@@ -492,11 +492,11 @@
       ],
       "why": "Autonomous issue-to-PR agent in a Docker sandbox: the \"agent in CI\" pattern.",
       "url": "https://github.com/OpenHands/OpenHands",
-      "stars": 95071,
-      "lastCommit": "2026-12-07T16:49:59Z",
+      "stars": 95144,
+      "lastCommit": "2026-12-08T16:58:48Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     },
     {
       "fullName": "Thysrael/Horizon",
@@ -505,11 +505,11 @@
       ],
       "why": "The open-source news pipeline that inspired this hub (fetch, dedupe, LLM score).",
       "url": "https://github.com/Thysrael/Horizon",
-      "stars": 15770,
-      "lastCommit": "2026-12-07T07:16:19Z",
+      "stars": 15791,
+      "lastCommit": "2026-12-08T08:11:03Z",
       "archived": false,
       "license": "MIT",
-      "verifiedAt": "2026-12-07T17:24:05.530Z"
+      "verifiedAt": "2026-12-08T16:59:40.937Z"
     }
   ]
 }
