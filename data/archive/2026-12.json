@@ -1,7 +1,680 @@
 {
   "month": "2026-12",
-  "count": 190,
+  "count": 230,
   "items": [
+    {
+      "id": "16974d45645a",
+      "title": "Playwright v1.66.0",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0",
+      "sourceId": "playwright-releases",
+      "sourceName": "Playwright releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-10T20:33:27.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "More control over retries testConfig.retries, testProject.retries and the retries option of test.describe.configure() now accept a list of rules that set the number of retries based on the error message. The largest matching count applies, and the latest failed attempt decides which rules match: // playwright.config.ts import { defineConfig } from '@playwright/test'; export default…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4bb1d7c27d1f",
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-10T18:55:46Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "64 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842439"
+    },
+    {
+      "id": "955716e9c086",
+      "title": "Selenium 4.55.0",
+      "url": "https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0",
+      "sourceId": "selenium-releases",
+      "sourceName": "Selenium releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-10T18:50:20.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Detailed Changelogs by Component Java | Python | DotNet | Ruby | JavaScript What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "35ec53f6a662",
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T17:36:16.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0e44a2479ee9",
+      "title": "Cypress Ambassador Spotlight: Roland Golla",
+      "url": "https://cypress.io/blog/cypress-ambassador-spotlight-roland-golla",
+      "sourceId": "cypress-blog",
+      "sourceName": "Cypress blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-10T17:12:41.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "The Ambassador Spotlight series puts the Cypress community's most generous members in the spotlight. Cypress Ambassadors are testers, developers, and educators who help others write better tests, whether on a conference stage, in a video tutorial or in a reply on the Cypress Discord. Each spotlight asks the same questions, and every Ambassador answers them differently. Learn more about the…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "dbc27f8f3e6d",
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-10T17:04:23Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "85 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50840859"
+    },
+    {
+      "id": "42d3eac7fee0",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a89af57cf2dd",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "bc75fa071059",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "1db7d8237c51",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "cf110853a2fa",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T15:05:52.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "6038bf24f14a",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T15:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "fd18634ec4f6",
+      "title": "How to Measure Your AI Features, with Sumit Chauhan, EVP of Microsoft Office",
+      "url": "https://news.aakashg.com/p/excel-agent-ship-decision",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T14:04:15.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Microsoft's Sumit Chauhan shipped Excel's agent at 57% when humans score 71%. The eval ladder before launch and the 3 numbers she reads every week after.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "26704865ba4f",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "6426c15cebff",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "869e6acd58c4",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "dedf58d50a94",
+      "title": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-10-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5c9c9c9551d0",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-10T10:04:07Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "100 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50835970"
+    },
+    {
+      "id": "2a964702e794",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e427db6d3950",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-10T08:34:00Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "183 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50835309"
+    },
+    {
+      "id": "f21ee4ef23ad",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "9e301a2a1979",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T07:35:15.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a plain integer, because the grader will read it…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "87043aa9baa4",
+      "title": "Introducing Supabase CLI v3 with agentic debugging",
+      "url": "https://supabase.com/blog/supabase-cli-v3-agentic-debugging",
+      "sourceId": "supabase-blog",
+      "sourceName": "Supabase blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "CLI v3 lets your AI coding agent read production logs and data from the terminal. Commands run locally by default, and remote changes need your confirmation.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8e7b283788fd",
+      "title": "Connected Logs: find the root cause faster, with your agents",
+      "url": "https://supabase.com/blog/connected-logs-find-the-root-cause-faster",
+      "sourceId": "supabase-blog",
+      "sourceName": "Supabase blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-10T07:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "You and your coding agent can now follow one request, or one user, across your Supabase logs.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a4238b8a95e9",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T04:44:23.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "21219fa58be5",
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T01:39:20.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python , psf",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "349bca1a08cc",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "45bb69dee203",
+      "title": "A proposal that could double Node HTTP server throughput",
+      "url": "https://nodeweekly.com/issues/651",
+      "sourceId": "node-weekly",
+      "sourceName": "Node Weekly",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "#​651 — December 10, 2026 Read on the Web Could a 'Batched' Mode Double Node's HTTP Server Throughput? — A PR from Matteo that adds an option to http.createServer() so native code handles sockets/HTTP parsing then hands requests to JavaScript in batches, with a basic benchmark jumping from 36k to 83k req/sec. Express and Fastify's tests already pass using the approach, so Matteo's hope is \"we…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4918f150cb1f",
+      "title": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+      "url": "https://tldr.tech/ai/2026-12-10",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "bfb9548c7692",
+      "title": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development",
+      "url": "https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon",
+      "sourceId": "spring-blog",
+      "sourceName": "Spring blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f213d469e569",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "88bb3f2e1967",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "eb05ed311a74",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-09T22:58:54.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "24dfa296ca63",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-09T22:49:53.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "14fd495f21ac",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7f620094f3e0",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-09T21:50:25Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "157 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50829443"
+    },
+    {
+      "id": "e2ecec11e383",
+      "title": "Claude Code v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-09T20:25:55.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai account not syncing when DISABLE_TELEMETRY or…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ea44eb69e4ac",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-09T18:24:12Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "446 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50826435"
+    },
     {
       "id": "4bc9ddc7a254",
       "title": "Serve open models with vLLM, .NET, and Aspire",
@@ -17,6 +690,23 @@
       ],
       "tagMethod": "source",
       "summary": "Learn what vLLM is, run open models in a .NET AI chat app with Aspire, read scanned PDFs with a vision-language model, and deploy it all to Azure Container Apps serverless GPUs. The post Serve open models with vLLM, .NET, and Aspire appeared first on .NET Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "550e879ddd76",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "firstSeenAt": "2026-12-10T21:09:10.386Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "summaryBy": "feed"
     },
     {
