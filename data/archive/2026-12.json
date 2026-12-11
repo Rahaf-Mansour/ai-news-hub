@@ -1,7 +1,374 @@
 {
   "month": "2026-12",
-  "count": 230,
+  "count": 253,
   "items": [
+    {
+      "id": "82fcbcc293ed",
+      "title": "Claude Code Action v1.0.297",
+      "url": "https://github.com/anthropics/claude-code-action/releases/tag/v1.0.297",
+      "sourceId": "claude-code-action-releases",
+      "sourceName": "Claude Code Action releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-11T21:38:51.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's Changed Other changes chore: bump Claude Code to 2.1.345 by @qing-ant in #2159 Full Changelog: v1.0.296...v1.0.297",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0ee310a90ceb",
+      "title": "Curioser and Curios",
+      "url": "https://developsense.com/blog/2026/12/curioser-and-curios",
+      "sourceId": "developsense",
+      "sourceName": "DevelopSense (Michael Bolton)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-11T20:04:31.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "When we’re testing, we discover bugs, risks, issues, and curios. What’s a curio? You’ve probably just encountered one. I’m going to leave the answer unresolved for a bit. Bear with me. What are we doing when we’re testing? Jerry Weinberg put it neatly: we’re gathering information with the intention of informing a decision. What kinds of information, though? Well, bugs, obviously. In the Rapid…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "53ea7966c36b",
+      "title": "Claude Code v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-11T19:54:56.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "2b1ac00e63ad",
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-11T19:15:38.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a0beaac744c1",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ecd947f27e2c",
+      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-11T16:36:22Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "272 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50855390"
+    },
+    {
+      "id": "31a581957dde",
+      "title": "AI debates debunked",
+      "url": "https://bensbites.com/p/ai-debates-debunked",
+      "sourceId": "bens-bites",
+      "sourceName": "Ben's Bites",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-11T14:02:23.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Be prepared for the questions around the holidays",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e524b05c97ae",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire",
+      "sourceId": "cloudflare-blog",
+      "sourceName": "Cloudflare blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4ca305deafd7",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-11T08:30:19.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a88e0d0936ae",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-11T01:58:35Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "509 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847550"
+    },
+    {
+      "id": "315b1944e606",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-11T00:31:36Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "192 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50846892"
+    },
+    {
+      "id": "1fbc751507b3",
+      "title": "@browserbasehq/stagehand@3.7.5",
+      "url": "https://github.com/browserbase/stagehand/releases/tag/%40browserbasehq%2Fstagehand%403.7.5",
+      "sourceId": "stagehand-releases",
+      "sourceName": "Stagehand releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-11T00:00:19.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Patch Changes #3683 b69810c Thanks @seanmcguire12! - Fix act and locators failing on XPaths that observe returns for SVG elements. #3683 b69810c Thanks @seanmcguire12! - Fix XPaths using local-name() or name() resolving to the wrong element on pages with a shadow root.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "347d71f1c41d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "51f2b3cffcab",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "59defe9e2763",
+      "title": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
+      "url": "https://tldr.tech/ai/2026-12-11",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e9e709dd7903",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "rules",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8d7e6c015853",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T23:29:13.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8cfcb627dfb8",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T23:17:18.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a82eca1ecfef",
+      "title": "Playwright MCP v0.0.87",
+      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87",
+      "sourceId": "playwright-mcp-releases",
+      "sourceName": "Playwright MCP releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-10T22:52:22.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "qa",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Highlights 🔎 See what changed after an action — whole-page snapshots in text replies now have revision names such as Snapshot r1. Action responses also report small changes since the previous revision, or None when nothing changed, alongside the full snapshot. Explicit browser_snapshot calls still return the requested snapshot without the change summary. (microsoft/playwright#44623) 🌐 Mock…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3f1000d169e2",
+      "title": "Claude Code v2.1.345",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-10T22:04:55.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "86761cf8babb",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-10T21:51:50.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "pm",
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "summaryBy": "feed"
+    },
     {
       "id": "16974d45645a",
       "title": "Playwright v1.66.0",
@@ -192,6 +559,24 @@
       "summaryBy": "feed"
     },
     {
+      "id": "229722d59586",
+      "title": "Freehand: What if the model managed it’s own context?",
+      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
+      "sourceId": "semantic-kernel-blog",
+      "sourceName": "Semantic Kernel & Agent Framework",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-10T15:15:07.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Most coding agents come with a growing collection of tools, reminders, and workflow rules. Freehand, a project from Microsoft researchers, asks how much of that machinery a capable model actually needs. Its answer is deliberately small: one bash tool, an editable conversation file, and a meter showing time, tokens, and cost. The model decides how […] The post Freehand: What if the model managed…",
+      "summaryBy": "feed"
+    },
+    {
       "id": "cf110853a2fa",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
@@ -274,6 +659,23 @@
       ],
       "tagMethod": "source",
       "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "53dcdd769bcd",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://anthropic.com/news/risk-report-updates",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-10T12:00:00.000Z",
+      "firstSeenAt": "2026-12-11T22:14:21.163Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "summaryBy": "feed"
     },
     {
