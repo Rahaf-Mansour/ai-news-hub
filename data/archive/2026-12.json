@@ -1,7 +1,111 @@
 {
   "month": "2026-12",
-  "count": 264,
+  "count": 272,
   "items": [
+    {
+      "id": "665f118c448d",
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-13T13:31:59.000Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5db77e8f3cbb",
+      "title": "promptfoo 0.128.0",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0",
+      "sourceId": "promptfoo-releases",
+      "sourceName": "promptfoo releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-13T07:33:50.000Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "0.128.0 (2026-12-13) ⚠ BREAKING CHANGES deps: make OpenCode and Docker npm opt-in and harden builds (#13102) Features cli: support ModelAudit 0.3.0 and SARIF baselines (#13194) (545ef0e) examples: add FLUX 3.1 image and video evals (#13134) (efe1ca7) examples: evaluate Qwen Audio 3.1 speech models (#13138) (2c90c72) plugins: ship the AI agent plugin with the npm package (#13107) (ed2ee43)…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "204d80d97eb2",
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-13T01:05:38Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "259 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50871734"
+    },
+    {
+      "id": "945658d8b671",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-12T23:54:53.000Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "40c794d129c7",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-12T23:35:39.000Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "eb3bbaf1174c",
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-12T21:12:15Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "68 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50869666"
+    },
     {
       "id": "0aae29b487e7",
       "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
@@ -140,6 +244,25 @@
       "tagMethod": "rules",
       "summary": "Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3…",
       "summaryBy": "feed"
+    },
+    {
+      "id": "3b1a8741b8dd",
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-11T22:04:24Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "103 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50859956"
     },
     {
       "id": "82fcbcc293ed",
@@ -315,6 +438,24 @@
       "tagMethod": "rules",
       "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
       "summaryBy": "feed"
+    },
+    {
+      "id": "9ecf2df7ee92",
+      "title": "Postgres 19: JIT Defaults Are Flip-Flopping",
+      "url": "https://snowflake.com/en/blog/engineering/postgres-19-jit-default-change",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-11T13:56:48Z",
+      "firstSeenAt": "2026-12-13T20:11:08.668Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "52 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50853105"
     },
     {
       "id": "d1bd1ef462c4",
