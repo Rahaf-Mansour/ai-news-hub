@@ -1,7 +1,126 @@
 {
   "month": "2026-12",
-  "count": 340,
+  "count": 350,
   "items": [
+    {
+      "id": "6d1aade10c4e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "db202483611d",
+      "title": "Discussion Guide: Product Discovery Can Start from a Solution, a Need, or an Outcome",
+      "url": "https://producttalk.org/where-discovery-starts-discussion-guide",
+      "sourceId": "product-talk",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T14:05:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week. That's why I created a discussion guide for Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0785f34b46d0",
+      "title": "Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
+      "url": "https://producttalk.org/where-discovery-starts",
+      "sourceId": "product-talk",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered. And they feel like they",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "19e31c1d63ba",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "73cb4416c8e9",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://anthropic.com/news/model-hardware-standard-arm",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8f8989a21c49",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "532c9cd43711",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "summaryBy": "feed"
+    },
     {
       "id": "6b43c9846fe2",
       "title": "API tracing now covers the advisor tool’s calls to its model.",
@@ -37,6 +156,57 @@
       "summary": "92 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "id": "a6ad2d2fb918",
+      "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+      "url": "https://tldr.tech/ai/2026-12-16",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "bab42aca1526",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f258e33b5eb5",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T16:12:52.563Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
     },
     {
       "id": "4ff0dc14799f",
