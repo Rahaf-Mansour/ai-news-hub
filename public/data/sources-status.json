@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:05:23.250Z",
+  "generatedAt": "2026-12-16T01:26:53.294Z",
   "sources": [
     {
       "id": "anthropic-news",
@@ -8,8 +8,8 @@
       "tier": "official",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.251Z",
-      "lastSuccess": "2026-12-14T23:05:23.251Z",
+      "lastFetched": "2026-12-16T01:26:53.295Z",
+      "lastSuccess": "2026-12-16T01:26:53.295Z",
       "count": 25
     },
     {
@@ -19,8 +19,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.264Z",
-      "lastSuccess": "2026-12-14T23:05:23.264Z",
+      "lastFetched": "2026-12-16T01:26:53.305Z",
+      "lastSuccess": "2026-12-16T01:26:53.305Z",
       "count": 20
     },
     {
@@ -30,8 +30,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.265Z",
-      "lastSuccess": "2026-12-14T23:05:23.265Z",
+      "lastFetched": "2026-12-16T01:26:53.306Z",
+      "lastSuccess": "2026-12-16T01:26:53.306Z",
       "count": 20
     },
     {
@@ -41,8 +41,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.266Z",
-      "lastSuccess": "2026-12-14T23:05:23.266Z",
+      "lastFetched": "2026-12-16T01:26:53.307Z",
+      "lastSuccess": "2026-12-16T01:26:53.307Z",
       "count": 10
     },
     {
@@ -52,8 +52,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.267Z",
-      "lastSuccess": "2026-12-14T23:05:23.267Z",
+      "lastFetched": "2026-12-16T01:26:53.308Z",
+      "lastSuccess": "2026-12-16T01:26:53.308Z",
       "count": 3
     },
     {
@@ -63,8 +63,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.268Z",
-      "lastSuccess": "2026-12-14T23:05:23.268Z",
+      "lastFetched": "2026-12-16T01:26:53.309Z",
+      "lastSuccess": "2026-12-16T01:26:53.309Z",
       "count": 15
     },
     {
@@ -74,8 +74,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.527Z",
-      "lastSuccess": "2026-12-14T23:05:23.527Z",
+      "lastFetched": "2026-12-16T01:26:53.557Z",
+      "lastSuccess": "2026-12-16T01:26:53.557Z",
       "count": 3
     },
     {
@@ -85,8 +85,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.617Z",
-      "lastSuccess": "2026-12-14T23:05:23.617Z",
+      "lastFetched": "2026-12-16T01:26:53.612Z",
+      "lastSuccess": "2026-12-16T01:26:53.612Z",
       "count": 10
     },
     {
@@ -96,8 +96,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.703Z",
-      "lastSuccess": "2026-12-14T23:05:23.703Z",
+      "lastFetched": "2026-12-16T01:26:53.661Z",
+      "lastSuccess": "2026-12-16T01:26:53.661Z",
       "count": 10
     },
     {
@@ -107,8 +107,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.742Z",
-      "lastSuccess": "2026-12-14T23:05:23.742Z",
+      "lastFetched": "2026-12-16T01:26:53.809Z",
+      "lastSuccess": "2026-12-16T01:26:53.809Z",
       "count": 15
     },
     {
@@ -118,8 +118,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.940Z",
-      "lastSuccess": "2026-12-14T23:05:23.940Z",
+      "lastFetched": "2026-12-16T01:26:53.819Z",
+      "lastSuccess": "2026-12-16T01:26:53.819Z",
       "count": 3
     },
     {
@@ -129,8 +129,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.947Z",
-      "lastSuccess": "2026-12-14T23:05:23.947Z",
+      "lastFetched": "2026-12-16T01:26:53.829Z",
+      "lastSuccess": "2026-12-16T01:26:53.829Z",
       "count": 1
     },
     {
@@ -140,8 +140,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.962Z",
-      "lastSuccess": "2026-12-14T23:05:23.962Z",
+      "lastFetched": "2026-12-16T01:26:53.870Z",
+      "lastSuccess": "2026-12-16T01:26:53.870Z",
       "count": 5
     },
     {
@@ -151,8 +151,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:23.998Z",
-      "lastSuccess": "2026-12-14T23:05:23.998Z",
+      "lastFetched": "2026-12-16T01:26:53.972Z",
+      "lastSuccess": "2026-12-16T01:26:53.972Z",
       "count": 2
     },
     {
@@ -162,8 +162,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.086Z",
-      "lastSuccess": "2026-12-14T23:05:24.086Z",
+      "lastFetched": "2026-12-16T01:26:54.024Z",
+      "lastSuccess": "2026-12-16T01:26:54.024Z",
       "count": 3
     },
     {
@@ -173,8 +173,8 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.168Z",
-      "lastSuccess": "2026-12-14T23:05:24.168Z",
+      "lastFetched": "2026-12-16T01:26:54.146Z",
+      "lastSuccess": "2026-12-16T01:26:54.146Z",
       "count": 2
     },
     {
@@ -184,8 +184,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.263Z",
-      "lastSuccess": "2026-12-14T23:05:24.263Z",
+      "lastFetched": "2026-12-16T01:26:54.328Z",
+      "lastSuccess": "2026-12-16T01:26:54.328Z",
       "count": 8
     },
     {
@@ -195,8 +195,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.348Z",
-      "lastSuccess": "2026-12-14T23:05:24.348Z",
+      "lastFetched": "2026-12-16T01:26:54.505Z",
+      "lastSuccess": "2026-12-16T01:26:54.505Z",
       "count": 5
     },
     {
@@ -206,8 +206,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.589Z",
-      "lastSuccess": "2026-12-14T23:05:24.589Z",
+      "lastFetched": "2026-12-16T01:26:54.532Z",
+      "lastSuccess": "2026-12-16T01:26:54.532Z",
       "count": 5
     },
     {
@@ -217,8 +217,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.596Z",
-      "lastSuccess": "2026-12-14T23:05:24.596Z",
+      "lastFetched": "2026-12-16T01:26:54.713Z",
+      "lastSuccess": "2026-12-16T01:26:54.713Z",
       "count": 5
     },
     {
@@ -228,8 +228,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.616Z",
-      "lastSuccess": "2026-12-14T23:05:24.616Z",
+      "lastFetched": "2026-12-16T01:26:54.763Z",
+      "lastSuccess": "2026-12-16T01:26:54.763Z",
       "count": 5
     },
     {
@@ -239,8 +239,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.686Z",
-      "lastSuccess": "2026-12-14T23:05:24.686Z",
+      "lastFetched": "2026-12-16T01:26:54.780Z",
+      "lastSuccess": "2026-12-16T01:26:54.780Z",
       "count": 5
     },
     {
@@ -250,9 +250,9 @@
       "tier": "official",
       "type": "release",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.768Z",
-      "lastSuccess": "2026-12-14T23:05:24.768Z",
-      "count": 0
+      "lastFetched": "2026-12-16T01:26:54.851Z",
+      "lastSuccess": "2026-12-16T01:26:54.851Z",
+      "count": 3
     },
     {
       "id": "javascript-weekly",
@@ -261,8 +261,8 @@
       "tier": "editorial",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:24.882Z",
-      "lastSuccess": "2026-12-14T23:05:24.882Z",
+      "lastFetched": "2026-12-16T01:26:54.883Z",
+      "lastSuccess": "2026-12-16T01:26:54.883Z",
       "count": 4
     },
     {
@@ -272,8 +272,8 @@
       "tier": "editorial",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.075Z",
-      "lastSuccess": "2026-12-14T23:05:25.075Z",
+      "lastFetched": "2026-12-16T01:26:54.941Z",
+      "lastSuccess": "2026-12-16T01:26:54.941Z",
       "count": 4
     },
     {
@@ -283,8 +283,8 @@
       "tier": "editorial",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.106Z",
-      "lastSuccess": "2026-12-14T23:05:25.106Z",
+      "lastFetched": "2026-12-16T01:26:54.992Z",
+      "lastSuccess": "2026-12-16T01:26:54.992Z",
       "count": 4
     },
     {
@@ -294,8 +294,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.125Z",
-      "lastSuccess": "2026-12-14T23:05:25.125Z",
+      "lastFetched": "2026-12-16T01:26:55.058Z",
+      "lastSuccess": "2026-12-16T01:26:55.058Z",
       "count": 5
     },
     {
@@ -305,8 +305,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.386Z",
-      "lastSuccess": "2026-12-14T23:05:25.386Z",
+      "lastFetched": "2026-12-16T01:26:55.243Z",
+      "lastSuccess": "2026-12-16T01:26:55.243Z",
       "count": 5
     },
     {
@@ -316,8 +316,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.426Z",
-      "lastSuccess": "2026-12-14T23:05:25.426Z",
+      "lastFetched": "2026-12-16T01:26:55.340Z",
+      "lastSuccess": "2026-12-16T01:26:55.340Z",
       "count": 5
     },
     {
@@ -327,8 +327,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.442Z",
-      "lastSuccess": "2026-12-14T23:05:25.442Z",
+      "lastFetched": "2026-12-16T01:26:55.344Z",
+      "lastSuccess": "2026-12-16T01:26:55.344Z",
       "count": 15
     },
     {
@@ -338,8 +338,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.457Z",
-      "lastSuccess": "2026-12-14T23:05:25.457Z",
+      "lastFetched": "2026-12-16T01:26:55.442Z",
+      "lastSuccess": "2026-12-16T01:26:55.442Z",
       "count": 15
     },
     {
@@ -349,8 +349,8 @@
       "tier": "editorial",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.470Z",
-      "lastSuccess": "2026-12-14T23:05:25.470Z",
+      "lastFetched": "2026-12-16T01:26:55.512Z",
+      "lastSuccess": "2026-12-16T01:26:55.512Z",
       "count": 10
     },
     {
@@ -360,8 +360,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.548Z",
-      "lastSuccess": "2026-12-14T23:05:25.548Z",
+      "lastFetched": "2026-12-16T01:26:55.556Z",
+      "lastSuccess": "2026-12-16T01:26:55.556Z",
       "count": 15
     },
     {
@@ -371,8 +371,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.571Z",
-      "lastSuccess": "2026-12-14T23:05:25.571Z",
+      "lastFetched": "2026-12-16T01:26:55.726Z",
+      "lastSuccess": "2026-12-16T01:26:55.726Z",
       "count": 15
     },
     {
@@ -382,8 +382,8 @@
       "tier": "editorial",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.596Z",
-      "lastSuccess": "2026-12-14T23:05:25.596Z",
+      "lastFetched": "2026-12-16T01:26:55.763Z",
+      "lastSuccess": "2026-12-16T01:26:55.763Z",
       "count": 15
     },
     {
@@ -393,8 +393,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.667Z",
-      "lastSuccess": "2026-12-14T23:05:25.667Z",
+      "lastFetched": "2026-12-16T01:26:55.868Z",
+      "lastSuccess": "2026-12-16T01:26:55.868Z",
       "count": 10
     },
     {
@@ -404,8 +404,8 @@
       "tier": "editorial",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.690Z",
-      "lastSuccess": "2026-12-14T23:05:25.690Z",
+      "lastFetched": "2026-12-16T01:26:55.876Z",
+      "lastSuccess": "2026-12-16T01:26:55.876Z",
       "count": 10
     },
     {
@@ -415,8 +415,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.745Z",
-      "lastSuccess": "2026-12-14T23:05:25.745Z",
+      "lastFetched": "2026-12-16T01:26:55.926Z",
+      "lastSuccess": "2026-12-16T01:26:55.926Z",
       "count": 5
     },
     {
@@ -426,8 +426,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.869Z",
-      "lastSuccess": "2026-12-14T23:05:25.869Z",
+      "lastFetched": "2026-12-16T01:26:56.001Z",
+      "lastSuccess": "2026-12-16T01:26:56.001Z",
       "count": 3
     },
     {
@@ -437,8 +437,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.878Z",
-      "lastSuccess": "2026-12-14T23:05:25.878Z",
+      "lastFetched": "2026-12-16T01:26:56.020Z",
+      "lastSuccess": "2026-12-16T01:26:56.020Z",
       "count": 3
     },
     {
@@ -448,9 +448,9 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.927Z",
-      "lastSuccess": "2026-12-14T23:05:25.927Z",
-      "count": 2
+      "lastFetched": "2026-12-16T01:26:56.040Z",
+      "lastSuccess": "2026-12-16T01:26:56.040Z",
+      "count": 1
     },
     {
       "id": "supabase-blog",
@@ -459,8 +459,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.949Z",
-      "lastSuccess": "2026-12-14T23:05:25.949Z",
+      "lastFetched": "2026-12-16T01:26:56.159Z",
+      "lastSuccess": "2026-12-16T01:26:56.159Z",
       "count": 3
     },
     {
@@ -470,8 +470,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.968Z",
-      "lastSuccess": "2026-12-14T23:05:25.968Z",
+      "lastFetched": "2026-12-16T01:26:56.173Z",
+      "lastSuccess": "2026-12-16T01:26:56.173Z",
       "count": 2
     },
     {
@@ -481,8 +481,8 @@
       "tier": "official",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:25.972Z",
-      "lastSuccess": "2026-12-14T23:05:25.972Z",
+      "lastFetched": "2026-12-16T01:26:56.198Z",
+      "lastSuccess": "2026-12-16T01:26:56.198Z",
       "count": 5
     },
     {
@@ -492,8 +492,8 @@
       "tier": "official",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.033Z",
-      "lastSuccess": "2026-12-14T23:05:26.033Z",
+      "lastFetched": "2026-12-16T01:26:56.219Z",
+      "lastSuccess": "2026-12-16T01:26:56.219Z",
       "count": 5
     },
     {
@@ -503,8 +503,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.042Z",
-      "lastSuccess": "2026-12-14T23:05:26.042Z",
+      "lastFetched": "2026-12-16T01:26:56.285Z",
+      "lastSuccess": "2026-12-16T01:26:56.285Z",
       "count": 5
     },
     {
@@ -514,8 +514,8 @@
       "tier": "official",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.106Z",
-      "lastSuccess": "2026-12-14T23:05:26.106Z",
+      "lastFetched": "2026-12-16T01:26:56.298Z",
+      "lastSuccess": "2026-12-16T01:26:56.298Z",
       "count": 3
     },
     {
@@ -525,8 +525,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.110Z",
-      "lastSuccess": "2026-12-14T23:05:26.110Z",
+      "lastFetched": "2026-12-16T01:26:56.312Z",
+      "lastSuccess": "2026-12-16T01:26:56.312Z",
       "count": 3
     },
     {
@@ -536,8 +536,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.175Z",
-      "lastSuccess": "2026-12-14T23:05:26.175Z",
+      "lastFetched": "2026-12-16T01:26:56.358Z",
+      "lastSuccess": "2026-12-16T01:26:56.358Z",
       "count": 3
     },
     {
@@ -547,8 +547,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.200Z",
-      "lastSuccess": "2026-12-14T23:05:26.200Z",
+      "lastFetched": "2026-12-16T01:26:56.472Z",
+      "lastSuccess": "2026-12-16T01:26:56.472Z",
       "count": 3
     },
     {
@@ -558,8 +558,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.206Z",
-      "lastSuccess": "2026-12-14T23:05:26.206Z",
+      "lastFetched": "2026-12-16T01:26:56.481Z",
+      "lastSuccess": "2026-12-16T01:26:56.481Z",
       "count": 3
     },
     {
@@ -569,8 +569,8 @@
       "tier": "editorial",
       "type": "article",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.338Z",
-      "lastSuccess": "2026-12-14T23:05:26.338Z",
+      "lastFetched": "2026-12-16T01:26:56.488Z",
+      "lastSuccess": "2026-12-16T01:26:56.488Z",
       "count": 3
     },
     {
@@ -580,8 +580,8 @@
       "tier": "community",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.350Z",
-      "lastSuccess": "2026-12-14T23:05:26.350Z",
+      "lastFetched": "2026-12-16T01:26:56.505Z",
+      "lastSuccess": "2026-12-16T01:26:56.505Z",
       "count": 2
     },
     {
@@ -591,9 +591,9 @@
       "tier": "community",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.369Z",
-      "lastSuccess": "2026-12-14T23:05:26.369Z",
-      "count": 2
+      "lastFetched": "2026-12-16T01:26:56.575Z",
+      "lastSuccess": "2026-12-16T01:26:56.575Z",
+      "count": 3
     },
     {
       "id": "hn-product",
@@ -602,8 +602,8 @@
       "tier": "community",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.378Z",
-      "lastSuccess": "2026-12-14T23:05:26.378Z",
+      "lastFetched": "2026-12-16T01:26:56.684Z",
+      "lastSuccess": "2026-12-16T01:26:56.684Z",
       "count": 0
     },
     {
@@ -613,9 +613,9 @@
       "tier": "community",
       "type": "news",
       "ok": true,
-      "lastFetched": "2026-12-14T23:05:26.447Z",
-      "lastSuccess": "2026-12-14T23:05:26.447Z",
-      "count": 0
+      "lastFetched": "2026-12-16T01:26:56.829Z",
+      "lastSuccess": "2026-12-16T01:26:56.829Z",
+      "count": 1
     }
   ]
 }

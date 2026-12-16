@@ -1,7 +1,833 @@
 {
   "month": "2026-12",
-  "count": 291,
+  "count": 340,
   "items": [
+    {
+      "id": "6b43c9846fe2",
+      "title": "API tracing now covers the advisor tool’s calls to its model.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-16T01:26:53.294Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "API tracing now covers compactions in Managed Agents sessions.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "aa43a266bd52",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://youtube.com/watch?v=1Lka-hNXP74",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-16T00:26:59Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "92 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "id": "4ff0dc14799f",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "26014f39c0a6",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T22:58:14.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "cc4c4d38c43b",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "1e933dd5a3b7",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T22:27:05.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "483400dde290",
+      "title": "How we make Vercel Flags fast",
+      "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-15T22:05:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Over 25 billion flag evaluations run on every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.Vercel Flags Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "54640eda3720",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "rules",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "64e37ed08347",
+      "title": "Next.js v16.5.2",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2",
+      "sourceId": "nextjs-releases",
+      "sourceName": "Next.js releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-15T21:23:41.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Action encryption keys Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers Denial of service in Next.js Image Optimization via crafted…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "884939800ff4",
+      "title": "Next.js v15.5.31",
+      "url": "https://github.com/vercel/next.js/releases/tag/v15.5.31",
+      "sourceId": "nextjs-releases",
+      "sourceName": "Next.js releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-15T21:23:41.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Action encryption keys Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers Denial of service in Next.js Image Optimization via crafted…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "31c5a99a1a50",
+      "title": "Claude Code v2.1.348",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-15T20:07:02.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP: with it set, claude -p restores a damaged…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "dfc553d28d26",
+      "title": "I want your feedback",
+      "url": "https://lennysnewsletter.com/p/we-want-your-feedback",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T20:02:30.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "29f34a639e98",
+      "title": "Playwright MCP vs AI Testing Agents: The Runner Is Only the Hands with Dan Belcher",
+      "url": "https://testguild.com/podcast/a616-dan",
+      "sourceId": "testguild",
+      "sourceName": "TestGuild",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T19:21:32.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "qa",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "62e253ceeb2c",
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
+      "sourceId": "dotnet-blog",
+      "sourceName": ".NET Blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-15T18:05:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0eed3d618a97",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "116f61e384ea",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3234257a61f6",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4474ad40f155",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "364c0beb2d35",
+      "title": "The Roadmap to Becoming a Product Builder (PB)",
+      "url": "https://news.aakashg.com/p/product-builder-roadmap-2027",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T17:56:41.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "PMs are becoming product builders. Who's hiring, what they pay, real case studies, the interviews, and a 12-course roadmap for any background.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "917668587006",
+      "title": "Next.js v15.5.30",
+      "url": "https://github.com/vercel/next.js/releases/tag/v15.5.30",
+      "sourceId": "nextjs-releases",
+      "sourceName": "Next.js releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-15T17:50:45.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "v15.5.30",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "2ec4fe86c1d0",
+      "title": "One dev, a new language, three months: the story of Exact",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T17:37:25.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4a027f04eea3",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a046fa55b858",
+      "title": "Cypress v16.6.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.6.0",
+      "sourceId": "cypress-releases",
+      "sourceName": "Cypress releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-15T17:25:57.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Changelog: https://docs.cypress.io/app/references/changelog#16-6-0",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e417d87fdb52",
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-15T17:11:48Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "53 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50907564"
+    },
+    {
+      "id": "63c9dbbac994",
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "url": "https://kybersql.com/whitepaper",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-15T16:42:00Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "54 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50907117"
+    },
+    {
+      "id": "8929de08e238",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-15T16:19:24Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "165 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50906767"
+    },
+    {
+      "id": "66e7b70f0312",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "650a83722084",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T15:58:40.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ba2aeecae33d",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7b1a45eb0a6a",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d2e5e381a1ad",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "bedfa8202d07",
+      "title": "Fragments: December 15",
+      "url": "https://martinfowler.com/fragments/2026-12-15.html",
+      "sourceId": "martin-fowler",
+      "sourceName": "Martin Fowler",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T14:29:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "37a86ee6cbce",
+      "title": "Computers and feet",
+      "url": "https://bensbites.com/p/computers-and-feet",
+      "sourceId": "bens-bites",
+      "sourceName": "Ben's Bites",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-15T14:19:43.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "What else could a computer be",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "aaba4e5903a3",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "b73281ba0695",
+      "title": "2026 Retro: AI Experiments - All Things Product Podcast with Teresa Torres & Petra Wille",
+      "url": "https://producttalk.org/2026-retro-ai-experiments-all-things-product-podcast-with-teresa-torres-petra-wille",
+      "sourceId": "product-talk",
+      "sourceName": "Product Talk (Teresa Torres)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI. So for the final episode of the year, she and Petra open up their own lab notebooks. In this year-",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d7e6ae093241",
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "url": "https://lennysnewsletter.com/p/google-is-cooking",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T13:31:52.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3c1ab42e2e54",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "44d608640900",
+      "title": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed).",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-15-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with… (+2 more)",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a8710bda1c0d",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "b998739adf02",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "27223cb455dd",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "6276ecf02783",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "1135b00329c4",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-15T00:05:28Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "146 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899093"
+    },
+    {
+      "id": "1c1029e3ac6a",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "2b2cd4bbf2aa",
+      "title": "Vite finally beats webpack in the State of JS",
+      "url": "https://javascriptweekly.com/issues/815",
+      "sourceId": "javascript-weekly",
+      "sourceName": "JavaScript Weekly",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "#​815 — December 15, 2026 Read on the Web JavaScript Weekly 📊 The State of JavaScript 2026 Results The results of this year's State of JavaScript survey are out, and there's a lot more change than usual. Highlights in the results include: Vite has leapfrogged webpack. For the first time in a decade, webpack isn't the most used build tool. Vite now wins for usage, while Rolldown leads on…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "9a996b6cc2fb",
+      "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+      "url": "https://tldr.tech/ai/2026-12-15",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a914997cff1f",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "6d9e85c50382",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-14T23:52:55.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is…",
+      "summaryBy": "feed"
+    },
     {
       "id": "9225170b8e4b",
       "title": "Quoting Sarah Drasner",
@@ -17,6 +843,23 @@
       ],
       "tagMethod": "source",
       "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "12f4fbba9e3c",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-14T22:41:58.000Z",
+      "firstSeenAt": "2026-12-16T01:26:53.294Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags…",
       "summaryBy": "feed"
     },
     {
