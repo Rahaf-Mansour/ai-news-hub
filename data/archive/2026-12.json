@@ -1,7 +1,374 @@
 {
   "month": "2026-12",
-  "count": 350,
+  "count": 377,
   "items": [
+    {
+      "id": "dc5b507735c8",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "rules",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c0c6a7683368",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-17T04:20:49Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "272 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50930674"
+    },
+    {
+      "id": "eb17e396c005",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-17T02:22:56.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5469e2980267",
+      "title": "What happened to Node in 2026",
+      "url": "https://nodeweekly.com/issues/652",
+      "sourceId": "node-weekly",
+      "sourceName": "Node Weekly",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "#​652 — December 17, 2026 Read on the Web 🎄 This is the final issue of 2026, so we're looking back at what happened in the Node world each month this year, as well as the links you clicked the most. We'll be back on January 7. :-) __ Your editor, Peter Cooper 🗓️ Node's 2026, Month by Month There wasn't one big defining story for Node in 2026, but several threads ran throughout the year, from…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "cebd8b11ed44",
+      "title": "Catch a Flaky Test Once, Reproduce It Every Time",
+      "url": "https://webdriver.io/blog/2026/12/17/devtools-replay-network",
+      "sourceId": "webdriverio-blog",
+      "sourceName": "WebdriverIO blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "A test passes nine times and fails on the tenth. You rerun it, it passes, and the failure is gone along with everything that caused it. Often the cause was never in the test at all: the server sent different data that one time, or two responses arrived in a different order.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d5dbfaab5b7a",
+      "title": "Spring Tools for coding agents: Ten things to ask your agent",
+      "url": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+      "sourceId": "spring-blog",
+      "sourceName": "Spring blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4355db63ce5c",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T23:54:15.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ae943c8f3d36",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-16T23:28:40Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "1600 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+      "id": "c4b45c593dc2",
+      "title": "Claude Code v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-16T23:15:14.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "b2733b7faacd",
+      "title": "The Proof Gap: The State of Test Automation 2027",
+      "url": "https://testguild.com/state-of-test-automation-2027",
+      "sourceId": "testguild",
+      "sourceName": "TestGuild",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T22:57:52.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a4d92262a4cb",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T22:17:40.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3684b3632d66",
+      "title": "Next.js v16.5.3",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+      "sourceId": "nextjs-releases",
+      "sourceName": "Next.js releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-16T21:30:08.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "v16.5.3",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e8c08f622510",
+      "title": "Claude Code v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-16T19:45:09.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c2d84007833d",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-16T19:15:05Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "169 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50924467"
+    },
+    {
+      "id": "702093c12c1f",
+      "title": "The Rise of the Full-Stack Builder",
+      "url": "https://news.aakashg.com/p/product-builder-keynote",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T18:37:28.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "pm",
+        "fs"
+      ],
+      "tagMethod": "rules",
+      "summary": "My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "217ac3a9f5d8",
+      "title": "Claude Code v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-16T18:15:07.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "43c0f01b1d2e",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "qa",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "87cedf3ae512",
+      "title": "Why I believe Anthropic is not trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-16T17:29:10Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "135 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50922761"
+    },
+    {
+      "id": "536cad475041",
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T17:06:32.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3141be786030",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-16T16:35:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a…",
+      "summaryBy": "feed"
+    },
     {
       "id": "6d1aade10c4e",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -88,6 +455,41 @@
       "summaryBy": "feed"
     },
     {
+      "id": "7d57a09fb3f2",
+      "title": "Mark Mildenberger joins Vercel as Chief Legal Officer",
+      "url": "https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf. Legal plays a central role in earning that trust, and today we're welcoming to lead the team as our Chief Legal Officer.Mark Mildenberger Mark joins us after more than 14 years at AWS, where he saw quarterly revenue grow from under $1 billion to $46 billion. He…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e47d23946af8",
+      "title": "You can now sign in to Supabase with your Claude account",
+      "url": "https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account",
+      "sourceId": "supabase-blog",
+      "sourceName": "Supabase blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-16T07:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "claude",
+        "fs"
+      ],
+      "tagMethod": "rules",
+      "summary": "Create your Supabase account straight from the Supabase plugin for Claude, or use your Claude account to sign in to Supabase.",
+      "summaryBy": "feed"
+    },
+    {
       "id": "8f8989a21c49",
       "title": "datasette 1.0a49",
       "url": "https://simonwillison.net/2026/Dec/16/datasette",
@@ -119,6 +521,23 @@
       ],
       "tagMethod": "source",
       "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7c6573d28c5f",
+      "title": "Patching the Linux kernel for 99% faster build cache initialization",
+      "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-16T03:02:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI .are measured in milliseconds The faster we turn code into a live URL, the faster you and your agents can verify it and ship it to your users. So, over the last 18 months, we have…",
       "summaryBy": "feed"
     },
     {
@@ -156,6 +575,40 @@
       "summary": "92 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50912948"
+    },
+    {
+      "id": "3d79a9930187",
+      "title": "The story of frontend development in 2026",
+      "url": "https://frontendfoc.us/issues/771",
+      "sourceId": "frontend-focus",
+      "sourceName": "Frontend Focus",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "With 2026 coming to a close, this week's issue looks back at how the year shook out. We'll be back on January 6 with a roundup of the top links of 2026. See you then! __ Chris Brandrick, your editor 🚀 Frontend Focus #​771 — December 16, 2026 | Read on the web 🗓️ The Year in Frontend: 2026 What were the big stories in frontend development this year? I've gone back through all of our issues from…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4c652b419848",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "rules",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "summaryBy": "feed"
     },
     {
       "id": "a6ad2d2fb918",
@@ -790,6 +1243,23 @@
       ],
       "tagMethod": "source",
       "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d7ec29dd8440",
+      "title": "Making the web agent-native with WebMCP",
+      "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "firstSeenAt": "2026-12-17T11:50:56.079Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls , , or instead of guessing which button to click.searchcontact_supportadd_to_cart As of December 2026, WebMCP is experimental and available through…",
       "summaryBy": "feed"
     },
     {
