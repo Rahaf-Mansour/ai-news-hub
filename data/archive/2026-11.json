@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "count": 598,
+  "count": 599,
   "items": [
     {
       "id": "0e3bf56e0ae9",
@@ -1955,6 +1955,24 @@
       ],
       "tagMethod": "source",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "2f8b029891d0",
+      "title": "We’ve added the data controls API, in beta.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#november-24-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-11-24T12:00:00.000Z",
+      "firstSeenAt": "2026-12-18T11:31:17.688Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
       "summaryBy": "feed"
     },
     {
