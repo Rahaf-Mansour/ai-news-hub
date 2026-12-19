@@ -1,8 +1,319 @@
 {
-  "generatedAt": "2026-12-18T11:31:17.688Z",
+  "generatedAt": "2026-12-19T10:56:10.439Z",
   "llmEnabled": false,
   "windowDays": 30,
   "items": [
+    {
+      "id": "9ba928d6201d",
+      "title": "How to Build a Software Factory as a PM",
+      "url": "https://news.aakashg.com/p/sentry-software-factory",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-19T06:30:09.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "claude",
+        "pm",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "strategy, prioritizing, prototypes, code and watching, run from Claude Code, plus a real bug it caught.",
+      "summaryBy": "feed",
+      "score": 7.04,
+      "areas": []
+    },
+    {
+      "id": "6ec7d4fe5998",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "summaryBy": "feed",
+      "score": 5.52,
+      "areas": []
+    },
+    {
+      "id": "0aac0c93d4c4",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-18T23:17:24Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "claude",
+        "qa"
+      ],
+      "tagMethod": "rules",
+      "summary": "479 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
+      "score": 5.39,
+      "areas": []
+    },
+    {
+      "id": "f3a3fa97a48c",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T21:31:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data…",
+      "summaryBy": "feed",
+      "score": 4.76,
+      "areas": []
+    },
+    {
+      "id": "673d1ec28202",
+      "title": "Claude Code v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge… (+20 earlier patches)",
+      "summaryBy": "feed",
+      "score": 4.68,
+      "areas": []
+    },
+    {
+      "id": "2865f0bf5356",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T19:58:31.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "summaryBy": "feed",
+      "score": 4.64,
+      "areas": []
+    },
+    {
+      "id": "e8be404c71f0",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T19:54:46.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "summaryBy": "feed",
+      "score": 4.64,
+      "areas": []
+    },
+    {
+      "id": "b060433a3bc0",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "summaryBy": "feed",
+      "score": 4.5,
+      "areas": []
+    },
+    {
+      "id": "545cacf34dc7",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T17:30:39.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that…",
+      "summaryBy": "feed",
+      "score": 4.47,
+      "areas": []
+    },
+    {
+      "id": "5a77f8cdd42c",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-18T16:15:01Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "679 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
+      "score": 4.88,
+      "areas": []
+    },
+    {
+      "id": "6bce76f2428a",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "summaryBy": "feed",
+      "score": 5.36,
+      "areas": []
+    },
+    {
+      "id": "acb691f532d0",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T15:33:37.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all…",
+      "summaryBy": "feed",
+      "score": 4.34,
+      "areas": []
+    },
+    {
+      "id": "8fff96b7d482",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "summaryBy": "feed",
+      "score": 4.3,
+      "areas": []
+    },
+    {
+      "id": "40e6883e4857",
+      "title": "We’ve launched images from MCP tools in beta for the MCP connector.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have.",
+      "summaryBy": "feed",
+      "score": 7.62,
+      "areas": []
+    },
+    {
+      "id": "64dacc568130",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+      "summaryBy": "feed",
+      "score": 6.62,
+      "areas": []
+    },
+    {
+      "id": "7937d54a3be5",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "summaryBy": "feed",
+      "score": 5.09,
+      "areas": []
+    },
     {
       "id": "8555768d3c68",
       "title": "Quoting Hang Xu",
@@ -19,7 +330,45 @@
       "tagMethod": "source",
       "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'…",
       "summaryBy": "feed",
-      "score": 5.63,
+      "score": 3.9,
+      "areas": []
+    },
+    {
+      "id": "3aeade938fba",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summaryBy": "feed",
+      "score": 5.89,
+      "areas": []
+    },
+    {
+      "id": "d7e1ba763c15",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "summaryBy": "feed",
+      "score": 4.89,
       "areas": []
     },
     {
@@ -38,7 +387,7 @@
       "tagMethod": "rules",
       "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
       "summaryBy": "feed",
-      "score": 5.54,
+      "score": 3.85,
       "areas": []
     },
     {
@@ -57,7 +406,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 5.34,
+      "score": 3.74,
       "areas": []
     },
     {
@@ -76,7 +425,7 @@
       "tagMethod": "rules",
       "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
       "summaryBy": "feed",
-      "score": 6.72,
+      "score": 5.18,
       "areas": []
     },
     {
@@ -95,7 +444,7 @@
       "tagMethod": "source",
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow…",
       "summaryBy": "feed",
-      "score": 4.94,
+      "score": 3.54,
       "areas": []
     },
     {
@@ -114,10 +463,107 @@
       "tagMethod": "source",
       "summary": "Bug Fixes #44630 [Bug]: WebKit on macOS: navigator.language doesn't match Accept-Language for some locales (ja-JP becomes ja) #44707 feat(firefox): roll to r1587 #44796 feat(firefox): roll to r1588 #44837 feat(chromium): roll to 161.0.8219.4 #44844 feat(firefox): roll to r1589 #44692 feat(webkit): roll to r2410 #44798 feat(webkit): roll to r2412 #44832 feat(webkit): roll to r2413 #44858 chore… (+1 earlier patch)",
       "summaryBy": "feed",
-      "score": 3.42,
+      "score": 2.02,
       "areas": [
         "automation"
       ]
+    },
+    {
+      "id": "9920a4e1c7b4",
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "sourceId": "spring-blog",
+      "sourceName": "Spring blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed",
+      "score": 4.52,
+      "areas": [
+        "backend"
+      ]
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summaryBy": "feed",
+      "score": 4.52,
+      "areas": []
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summaryBy": "feed",
+      "score": 4.52,
+      "areas": []
+    },
+    {
+      "id": "170f5dac73d3",
+      "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
+      "url": "https://tldr.tech/ai/2026-12-18",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed",
+      "score": 3.52,
+      "areas": []
+    },
+    {
+      "id": "2bce7c1a0227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed",
+      "score": 3.52,
+      "areas": []
     },
     {
       "id": "91706a6749a5",
@@ -135,7 +581,7 @@
       "tagMethod": "source",
       "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
       "summaryBy": "feed",
-      "score": 5.87,
+      "score": 4.5,
       "areas": []
     },
     {
@@ -153,9 +599,9 @@
         "se"
       ],
       "tagMethod": "source",
-      "summary": "Highlights This patch focuses on session isolation and reliability. There are no new MCP tools or options. 🐛 Fixes fix(mcp): preserve isolated context during crash recovery — after a tab crashes, its replacement stays in the same named isolated context rather than switching to the default context, preserving the intended cookies and local storage for subsequent tool calls (#1907)… (+2 earlier patches)",
+      "summary": "Highlights This patch focuses on session isolation and reliability. There are no new MCP tools or options. 🐛 Fixes fix(mcp): preserve isolated context during crash recovery — after a tab crashes, its replacement stays in the same named isolated context rather than switching to the default context, preserving the intended cookies and local storage for subsequent tool calls (#1907)… (+1 earlier patch)",
       "summaryBy": "feed",
-      "score": 3.36,
+      "score": 1.99,
       "areas": [
         "automation"
       ]
@@ -176,7 +622,7 @@
       "tagMethod": "source",
       "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip…",
       "summaryBy": "feed",
-      "score": 4.79,
+      "score": 3.46,
       "areas": []
     },
     {
@@ -195,7 +641,7 @@
       "tagMethod": "source",
       "summary": "Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered…",
       "summaryBy": "feed",
-      "score": 4.69,
+      "score": 3.4,
       "areas": []
     },
     {
@@ -214,28 +660,30 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 4.56,
+      "score": 3.33,
       "areas": []
     },
     {
-      "id": "320a6dba163a",
-      "title": "Claude Code v2.1.352",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "sourceId": "claude-code-releases",
-      "sourceName": "Claude Code releases",
-      "tier": "official",
-      "type": "release",
-      "publishedAt": "2026-12-17T18:35:15.000Z",
-      "firstSeenAt": "2026-12-18T11:31:17.688Z",
+      "id": "59d9a1fe78b1",
+      "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-17T19:02:47Z",
+      "firstSeenAt": "2026-12-19T10:56:10.439Z",
       "roles": [
-        "claude",
-        "se"
+        "fs"
       ],
       "tagMethod": "source",
-      "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can… (+20 earlier patches)",
+      "summary": "57 points on Hacker News.",
       "summaryBy": "feed",
-      "score": 4.5,
-      "areas": []
+      "discussionUrl": "https://news.ycombinator.com/item?id=50940790",
+      "score": 2.32,
+      "areas": [
+        "backend"
+      ]
     },
     {
       "id": "e5556e6553d5",
@@ -253,7 +701,7 @@
       "tagMethod": "source",
       "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
       "summaryBy": "feed",
-      "score": 4.49,
+      "score": 3.3,
       "areas": []
     },
     {
@@ -272,7 +720,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 4.45,
+      "score": 3.28,
       "areas": []
     },
     {
@@ -292,7 +740,7 @@
       "summary": "606 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
-      "score": 4.9,
+      "score": 3.75,
       "areas": []
     },
     {
@@ -311,26 +759,7 @@
       "tagMethod": "source",
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "summaryBy": "feed",
-      "score": 6.39,
-      "areas": []
-    },
-    {
-      "id": "7379159793ef",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "firstSeenAt": "2026-12-18T11:31:17.688Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "summaryBy": "feed",
-      "score": 5.39,
+      "score": 5.25,
       "areas": []
     },
     {
@@ -349,7 +778,26 @@
       "tagMethod": "source",
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "summaryBy": "feed",
-      "score": 5.39,
+      "score": 4.25,
+      "areas": []
+    },
+    {
+      "id": "7379159793ef",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "firstSeenAt": "2026-12-18T11:31:17.688Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summaryBy": "feed",
+      "score": 4.25,
       "areas": []
     },
     {
@@ -368,7 +816,7 @@
       "tagMethod": "rules",
       "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
       "summaryBy": "feed",
-      "score": 4.26,
+      "score": 3.18,
       "areas": []
     },
     {
@@ -387,7 +835,7 @@
       "tagMethod": "source",
       "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop. Sumeet…",
       "summaryBy": "feed",
-      "score": 4.24,
+      "score": 3.17,
       "areas": []
     },
     {
@@ -407,7 +855,7 @@
       "tagMethod": "rules",
       "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
       "summaryBy": "feed",
-      "score": 4.21,
+      "score": 3.15,
       "areas": []
     },
     {
@@ -426,7 +874,7 @@
       "tagMethod": "source",
       "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
       "summaryBy": "feed",
-      "score": 5.2,
+      "score": 4.15,
       "areas": []
     },
     {
@@ -446,7 +894,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 6.58,
+      "score": 5.59,
       "areas": []
     },
     {
@@ -465,7 +913,7 @@
       "tagMethod": "rules",
       "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
       "summaryBy": "feed",
-      "score": 3.9,
+      "score": 2.99,
       "areas": [
         "ai-testing"
       ]
@@ -486,7 +934,7 @@
       "tagMethod": "rules",
       "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with…",
       "summaryBy": "feed",
-      "score": 3.86,
+      "score": 2.97,
       "areas": []
     },
     {
@@ -506,7 +954,7 @@
       "tagMethod": "rules",
       "summary": "Admins can enable automatic sign-in to Supabase for their teams in ChatGPT, using OpenAI or Okta. In beta on ChatGPT Business and Enterprise.",
       "summaryBy": "feed",
-      "score": 4.81,
+      "score": 3.95,
       "areas": [
         "backend"
       ]
@@ -528,7 +976,7 @@
       "summary": "272 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
-      "score": 4.18,
+      "score": 3.38,
       "areas": []
     },
     {
@@ -547,7 +995,7 @@
       "tagMethod": "source",
       "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
       "summaryBy": "feed",
-      "score": 3.59,
+      "score": 2.83,
       "areas": []
     },
     {
@@ -566,7 +1014,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in…",
       "summaryBy": "feed",
-      "score": 3.53,
+      "score": 2.8,
       "areas": []
     },
     {
@@ -585,7 +1033,7 @@
       "tagMethod": "source",
       "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I…",
       "summaryBy": "feed",
-      "score": 3.52,
+      "score": 2.79,
       "areas": []
     },
     {
@@ -604,7 +1052,7 @@
       "tagMethod": "rules",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "summaryBy": "feed",
-      "score": 4.49,
+      "score": 3.78,
       "areas": []
     },
     {
@@ -623,7 +1071,7 @@
       "tagMethod": "source",
       "summary": "A test passes nine times and fails on the tenth. You rerun it, it passes, and the failure is gone along with everything that caused it. Often the cause was never in the test at all: the server sent different data that one time, or two responses arrived in a different order.",
       "summaryBy": "feed",
-      "score": 4.49,
+      "score": 3.78,
       "areas": [
         "automation"
       ]
@@ -645,7 +1093,7 @@
       "tagMethod": "rules",
       "summary": "",
       "summaryBy": "feed",
-      "score": 4.49,
+      "score": 3.78,
       "areas": [
         "backend"
       ]
@@ -666,29 +1114,10 @@
       "tagMethod": "source",
       "summary": "#​652 — December 17, 2026 Read on the Web 🎄 This is the final issue of 2026, so we're looking back at what happened in the Node world each month this year, as well as the links you clicked the most. We'll be back on January 7. :-) __ Your editor, Peter Cooper 🗓️ Node's 2026, Month by Month There wasn't one big defining story for Node in 2026, but several threads ran throughout the year, from…",
       "summaryBy": "feed",
-      "score": 3.49,
+      "score": 2.78,
       "areas": [
         "backend"
       ]
-    },
-    {
-      "id": "6367424bcb10",
-      "title": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
-      "url": "https://tldr.tech/ai/2026-12-17",
-      "sourceId": "tldr-ai",
-      "sourceName": "TLDR AI",
-      "tier": "editorial",
-      "type": "news",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "firstSeenAt": "2026-12-18T11:31:17.688Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "",
-      "summaryBy": "feed",
-      "score": 3.49,
-      "areas": []
     },
     {
       "id": "2521eacaea28",
@@ -706,7 +1135,26 @@
       "tagMethod": "rules",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.49,
+      "score": 2.78,
+      "areas": []
+    },
+    {
+      "id": "6367424bcb10",
+      "title": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
+      "url": "https://tldr.tech/ai/2026-12-17",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-18T11:31:17.688Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed",
+      "score": 2.78,
       "areas": []
     },
     {
@@ -725,7 +1173,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.49,
+      "score": 2.78,
       "areas": []
     },
     {
@@ -744,7 +1192,7 @@
       "tagMethod": "source",
       "summary": "Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
       "summaryBy": "feed",
-      "score": 3.49,
+      "score": 2.78,
       "areas": []
     },
     {
@@ -764,7 +1212,7 @@
       "summary": "1600 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
-      "score": 3.97,
+      "score": 3.27,
       "areas": []
     },
     {
@@ -783,7 +1231,7 @@
       "tagMethod": "source",
       "summary": "Explore TestGuild’s 2027 test automation survey: AI adoption, Playwright selections, maintenance, budgets and the evidence behind AI-generated tests.",
       "summaryBy": "feed",
-      "score": 3.45,
+      "score": 2.76,
       "areas": [
         "automation"
       ]
@@ -804,7 +1252,7 @@
       "tagMethod": "source",
       "summary": "Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
       "summaryBy": "feed",
-      "score": 3.42,
+      "score": 2.74,
       "areas": []
     },
     {
@@ -823,7 +1271,7 @@
       "tagMethod": "source",
       "summary": "v16.5.3 (+4 earlier patches)",
       "summaryBy": "feed",
-      "score": 1.89,
+      "score": 1.23,
       "areas": [
         "frontend"
       ]
@@ -845,7 +1293,7 @@
       "summary": "169 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
-      "score": 3.81,
+      "score": 3.18,
       "areas": []
     },
     {
@@ -865,7 +1313,7 @@
       "tagMethod": "rules",
       "summary": "My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.",
       "summaryBy": "feed",
-      "score": 3.28,
+      "score": 2.67,
       "areas": []
     },
     {
@@ -885,7 +1333,7 @@
       "tagMethod": "rules",
       "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
       "summaryBy": "feed",
-      "score": 4.25,
+      "score": 3.65,
       "areas": [
         "ai-testing"
       ]
@@ -907,7 +1355,7 @@
       "summary": "135 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
-      "score": 3.74,
+      "score": 3.15,
       "areas": []
     },
     {
@@ -926,7 +1374,7 @@
       "tagMethod": "source",
       "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
       "summaryBy": "feed",
-      "score": 3.23,
+      "score": 2.64,
       "areas": []
     },
     {
@@ -945,7 +1393,7 @@
       "tagMethod": "source",
       "summary": "in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a…",
       "summaryBy": "feed",
-      "score": 3.21,
+      "score": 2.63,
       "areas": []
     },
     {
@@ -964,7 +1412,7 @@
       "tagMethod": "source",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "summaryBy": "feed",
-      "score": 4.19,
+      "score": 3.62,
       "areas": []
     },
     {
@@ -983,7 +1431,7 @@
       "tagMethod": "source",
       "summary": "Reading an article is the easy part. The hard part is figuring out what it means for your team, your product and your week. That's why I created a discussion guide for Product Discovery Can Start from a Solution, a Need, or an Outcome (Here's How)",
       "summaryBy": "feed",
-      "score": 3.13,
+      "score": 2.59,
       "areas": []
     },
     {
@@ -1002,7 +1450,7 @@
       "tagMethod": "source",
       "summary": "When it comes to the discovery habits, something is better than nothing. But I still meet teams who feel stuck. They don't know where to start. They are often told what to build by stakeholders and leaders. They don't feel empowered. And they feel like they",
       "summaryBy": "feed",
-      "score": 3.13,
+      "score": 2.59,
       "areas": []
     },
     {
@@ -1021,7 +1469,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.08,
+      "score": 2.56,
       "areas": []
     },
     {
@@ -1040,7 +1488,7 @@
       "tagMethod": "source",
       "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
       "summaryBy": "feed",
-      "score": 5.57,
+      "score": 5.06,
       "areas": []
     },
     {
@@ -1059,7 +1507,7 @@
       "tagMethod": "source",
       "summary": "When our customers run agents on Vercel, they're trusting us with software that can write code, call models, and act on their behalf. Legal plays a central role in earning that trust, and today we're welcoming to lead the team as our Chief Legal Officer.Mark Mildenberger Mark joins us after more than 14 years at AWS, where he saw quarterly revenue grow from under $1 billion to $46 billion. He…",
       "summaryBy": "feed",
-      "score": 3.96,
+      "score": 3.5,
       "areas": []
     },
     {
@@ -1079,7 +1527,7 @@
       "tagMethod": "rules",
       "summary": "Explore the latest Chrome Web Store updates, including API v2 expansion, Editors' choice, dark mode, privacy changes, and expanded country support.",
       "summaryBy": "feed",
-      "score": 3.96,
+      "score": 3.5,
       "areas": [
         "frontend"
       ]
@@ -1101,7 +1549,7 @@
       "tagMethod": "rules",
       "summary": "Create your Supabase account straight from the Supabase plugin for Claude, or use your Claude account to sign in to Supabase.",
       "summaryBy": "feed",
-      "score": 5.43,
+      "score": 4.99,
       "areas": [
         "backend"
       ]
@@ -1122,7 +1570,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission…",
       "summaryBy": "feed",
-      "score": 2.89,
+      "score": 2.47,
       "areas": []
     },
     {
@@ -1141,7 +1589,7 @@
       "tagMethod": "source",
       "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
       "summaryBy": "feed",
-      "score": 2.88,
+      "score": 2.46,
       "areas": []
     },
     {
@@ -1160,7 +1608,7 @@
       "tagMethod": "source",
       "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, but it also means deploying code to production as quickly as possible. For example, artifact deployments from the Vercel CLI .are measured in milliseconds The faster we turn code into a live URL, the faster you and your agents can verify it and ship it to your users. So, over the last 18 months, we have…",
       "summaryBy": "feed",
-      "score": 3.83,
+      "score": 3.43,
       "areas": []
     },
     {
@@ -1180,7 +1628,7 @@
       "tagMethod": "source",
       "summary": "API tracing now covers compactions in Managed Agents sessions.",
       "summaryBy": "feed",
-      "score": 5.3,
+      "score": 4.92,
       "areas": []
     },
     {
@@ -1200,7 +1648,7 @@
       "summary": "92 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50912948",
-      "score": 1.78,
+      "score": 1.4,
       "areas": []
     },
     {
@@ -1219,7 +1667,7 @@
       "tagMethod": "source",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
       "summaryBy": "feed",
-      "score": 3.77,
+      "score": 3.4,
       "areas": []
     },
     {
@@ -1238,7 +1686,7 @@
       "tagMethod": "rules",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "summaryBy": "feed",
-      "score": 3.77,
+      "score": 3.4,
       "areas": []
     },
     {
@@ -1257,7 +1705,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.77,
+      "score": 2.4,
       "areas": []
     },
     {
@@ -1276,7 +1724,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.77,
+      "score": 2.4,
       "areas": []
     },
     {
@@ -1295,7 +1743,7 @@
       "tagMethod": "source",
       "summary": "With 2026 coming to a close, this week's issue looks back at how the year shook out. We'll be back on January 6 with a roundup of the top links of 2026. See you then! __ Chris Brandrick, your editor 🚀 Frontend Focus #​771 — December 16, 2026 | Read on the web 🗓️ The Year in Frontend: 2026 What were the big stories in frontend development this year? I've gone back through all of our issues from…",
       "summaryBy": "feed",
-      "score": 2.77,
+      "score": 2.4,
       "areas": [
         "frontend"
       ]
@@ -1316,7 +1764,7 @@
       "tagMethod": "source",
       "summary": "Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new…",
       "summaryBy": "feed",
-      "score": 2.76,
+      "score": 2.4,
       "areas": []
     },
     {
@@ -1335,7 +1783,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "summaryBy": "feed",
-      "score": 2.74,
+      "score": 2.39,
       "areas": []
     },
     {
@@ -1354,7 +1802,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
       "summaryBy": "feed",
-      "score": 2.74,
+      "score": 2.39,
       "areas": []
     },
     {
@@ -1373,7 +1821,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
       "summaryBy": "feed",
-      "score": 2.73,
+      "score": 2.38,
       "areas": []
     },
     {
@@ -1392,7 +1840,7 @@
       "tagMethod": "source",
       "summary": "Over 25 billion flag evaluations run on every day. Each one happens in your application's memory and resolves in under a millisecond, and flag updates reach every region globally in about a second.Vercel Flags Evaluations stay fast because they don't touch the network. Your application still needs the current rules before its first evaluation, though, and it needs to know when those rules…",
       "summaryBy": "feed",
-      "score": 3.73,
+      "score": 3.38,
       "areas": []
     },
     {
@@ -1411,7 +1859,7 @@
       "tagMethod": "rules",
       "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
       "summaryBy": "feed",
-      "score": 2.72,
+      "score": 2.38,
       "areas": [
         "ai-testing"
       ]
@@ -1432,7 +1880,7 @@
       "tagMethod": "source",
       "summary": "This release contains security fixes for the following advisories: High Platform credential disclosure via Server Action redirect chains in Next.js App Router Unsafe distDir exposes private build artifacts and Server Action encryption keys Unauthenticated denial of service in Next.js automatic HEAD handling of streaming Route Handlers Denial of service in Next.js Image Optimization via crafted… (+1 earlier patch)",
       "summaryBy": "feed",
-      "score": 1.21,
+      "score": 0.87,
       "areas": [
         "frontend"
       ]
@@ -1453,7 +1901,7 @@
       "tagMethod": "source",
       "summary": "Take the 2026 readers’ survey—fabulous prizes await!",
       "summaryBy": "feed",
-      "score": 2.69,
+      "score": 2.36,
       "areas": []
     },
     {
@@ -1473,7 +1921,7 @@
       "tagMethod": "rules",
       "summary": "About This Episode: This episode is sponsored by mabl. ▶ TRY mabl FREE FOR 14 DAYS: testgld.link/FreeTrail If an AI […]",
       "summaryBy": "feed",
-      "score": 2.67,
+      "score": 2.35,
       "areas": [
         "automation"
       ]
@@ -1494,7 +1942,7 @@
       "tagMethod": "source",
       "summary": "Meet IDecisionClient, an experimental .NET API for decision models. Ask a model a fixed set of questions and get a probability for each option you give it, from a hosted or local provider. The post Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET appeared first on .NET Blog.",
       "summaryBy": "feed",
-      "score": 4.65,
+      "score": 4.34,
       "areas": [
         "backend"
       ]
@@ -1515,7 +1963,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.65,
+      "score": 2.34,
       "areas": []
     },
     {
@@ -1534,7 +1982,7 @@
       "tagMethod": "source",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
       "summaryBy": "feed",
-      "score": 3.65,
+      "score": 3.34,
       "areas": []
     },
     {
@@ -1553,7 +2001,7 @@
       "tagMethod": "source",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "summaryBy": "feed",
-      "score": 3.65,
+      "score": 3.34,
       "areas": []
     },
     {
@@ -1572,7 +2020,7 @@
       "tagMethod": "rules",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "summaryBy": "feed",
-      "score": 3.65,
+      "score": 3.34,
       "areas": []
     },
     {
@@ -1591,7 +2039,7 @@
       "tagMethod": "source",
       "summary": "PMs are becoming product builders. Who's hiring, what they pay, real case studies, the interviews, and a 12-course roadmap for any background.",
       "summaryBy": "feed",
-      "score": 2.65,
+      "score": 2.34,
       "areas": []
     },
     {
@@ -1610,7 +2058,7 @@
       "tagMethod": "source",
       "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
       "summaryBy": "feed",
-      "score": 2.64,
+      "score": 2.33,
       "areas": []
     },
     {
@@ -1629,7 +2077,7 @@
       "tagMethod": "source",
       "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
       "summaryBy": "feed",
-      "score": 3.64,
+      "score": 3.33,
       "areas": []
     },
     {
@@ -1648,7 +2096,7 @@
       "tagMethod": "source",
       "summary": "Changelog: https://docs.cypress.io/app/references/changelog#16-6-0",
       "summaryBy": "feed",
-      "score": 3.64,
+      "score": 3.33,
       "areas": [
         "automation"
       ]
@@ -1670,7 +2118,7 @@
       "summary": "53 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50907564",
-      "score": 1.63,
+      "score": 1.33,
       "areas": []
     },
     {
@@ -1690,7 +2138,7 @@
       "summary": "54 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50907117",
-      "score": 1.63,
+      "score": 1.33,
       "areas": [
         "backend"
       ]
@@ -1713,7 +2161,7 @@
       "summary": "165 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
-      "score": 3.12,
+      "score": 2.82,
       "areas": []
     },
     {
@@ -1732,7 +2180,7 @@
       "tagMethod": "source",
       "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
       "summaryBy": "feed",
-      "score": 3.61,
+      "score": 3.32,
       "areas": []
     },
     {
@@ -1751,7 +2199,7 @@
       "tagMethod": "source",
       "summary": "My comment on Ask HN: How do I stop getting dumber &mdash; Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At…",
       "summaryBy": "feed",
-      "score": 2.61,
+      "score": 2.32,
       "areas": []
     },
     {
@@ -1770,7 +2218,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.61,
+      "score": 2.32,
       "areas": []
     },
     {
@@ -1789,7 +2237,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.6,
+      "score": 2.31,
       "areas": []
     },
     {
@@ -1808,7 +2256,7 @@
       "tagMethod": "source",
       "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
       "summaryBy": "feed",
-      "score": 3.6,
+      "score": 3.31,
       "areas": []
     },
     {
@@ -1827,7 +2275,7 @@
       "tagMethod": "source",
       "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering. India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few…",
       "summaryBy": "feed",
-      "score": 2.59,
+      "score": 2.31,
       "areas": []
     },
     {
@@ -1846,7 +2294,7 @@
       "tagMethod": "source",
       "summary": "What else could a computer be",
       "summaryBy": "feed",
-      "score": 2.59,
+      "score": 2.31,
       "areas": []
     },
     {
@@ -1865,7 +2313,7 @@
       "tagMethod": "source",
       "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
       "summaryBy": "feed",
-      "score": 3.58,
+      "score": 3.3,
       "areas": []
     },
     {
@@ -1884,7 +2332,7 @@
       "tagMethod": "source",
       "summary": "Listen to this episode on: Spotify | Apple Podcasts Teresa Torres asked her readers what they're most excited to learn in 2027. Every single answer, without exception, was AI. So for the final episode of the year, she and Petra open up their own lab notebooks. In this year-",
       "summaryBy": "feed",
-      "score": 2.58,
+      "score": 2.3,
       "areas": []
     },
     {
@@ -1903,7 +2351,7 @@
       "tagMethod": "source",
       "summary": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
       "summaryBy": "feed",
-      "score": 2.57,
+      "score": 2.3,
       "areas": []
     },
     {
@@ -1922,7 +2370,7 @@
       "tagMethod": "source",
       "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI agents can call directly. Each tool has a name, a natural-language description, and an optional JSON Schema for its inputs and outputs, so an agent calls , , or instead of guessing which button to click.searchcontact_supportadd_to_cart As of December 2026, WebMCP is experimental and available through…",
       "summaryBy": "feed",
-      "score": 3.56,
+      "score": 3.29,
       "areas": []
     },
     {
@@ -1942,7 +2390,7 @@
       "tagMethod": "source",
       "summary": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with… (+2 more)",
       "summaryBy": "feed",
-      "score": 6.05,
+      "score": 5.79,
       "areas": []
     },
     {
@@ -1961,8 +2409,8 @@
       "tagMethod": "source",
       "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
       "summaryBy": "feed",
-      "score": 5.55,
       "discussionUrl": "https://news.ycombinator.com/item?id=50907830",
+      "score": 5.29,
       "areas": []
     },
     {
@@ -1981,7 +2429,7 @@
       "tagMethod": "source",
       "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
       "summaryBy": "feed",
-      "score": 5.05,
+      "score": 4.79,
       "areas": []
     },
     {
@@ -2000,8 +2448,29 @@
       "tagMethod": "rules",
       "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
       "summaryBy": "feed",
-      "score": 3.49,
+      "score": 3.26,
       "areas": []
+    },
+    {
+      "id": "1b58d9579b75",
+      "title": "What's new in WebGPU (Chrome 157-160)",
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "sourceId": "chrome-devs",
+      "sourceName": "Chrome for Developers",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "firstSeenAt": "2026-12-18T11:31:17.688Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
+      "summaryBy": "feed",
+      "score": 3.26,
+      "areas": [
+        "frontend"
+      ]
     },
     {
       "id": "e741d9c72e28",
@@ -2020,30 +2489,9 @@
       "tagMethod": "rules",
       "summary": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension actions and debug Chrome extensions end to end.",
       "summaryBy": "feed",
-      "score": 3.49,
+      "score": 3.26,
       "areas": [
         "automation",
-        "frontend"
-      ]
-    },
-    {
-      "id": "1b58d9579b75",
-      "title": "What's new in WebGPU (Chrome 157-160)",
-      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
-      "sourceId": "chrome-devs",
-      "sourceName": "Chrome for Developers",
-      "tier": "official",
-      "type": "article",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "firstSeenAt": "2026-12-18T11:31:17.688Z",
-      "roles": [
-        "fs"
-      ],
-      "tagMethod": "source",
-      "summary": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, WebGPU opt-out for Android WebView apps, and more.",
-      "summaryBy": "feed",
-      "score": 3.49,
-      "areas": [
         "frontend"
       ]
     },
@@ -2063,7 +2511,7 @@
       "tagMethod": "source",
       "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
       "summaryBy": "feed",
-      "score": 2.48,
+      "score": 2.25,
       "areas": []
     },
     {
@@ -2082,7 +2530,7 @@
       "tagMethod": "source",
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "summaryBy": "feed",
-      "score": 3.46,
+      "score": 3.24,
       "areas": []
     },
     {
@@ -2102,7 +2550,7 @@
       "summary": "146 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
-      "score": 2.89,
+      "score": 2.71,
       "areas": []
     },
     {
@@ -2121,7 +2569,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.39,
+      "score": 3.21,
       "areas": []
     },
     {
@@ -2140,7 +2588,7 @@
       "tagMethod": "source",
       "summary": "#​815 — December 15, 2026 Read on the Web JavaScript Weekly 📊 The State of JavaScript 2026 Results The results of this year's State of JavaScript survey are out, and there's a lot more change than usual. Highlights in the results include: Vite has leapfrogged webpack. For the first time in a decade, webpack isn't the most used build tool. Vite now wins for usage, while Rolldown leads on…",
       "summaryBy": "feed",
-      "score": 2.39,
+      "score": 2.21,
       "areas": [
         "frontend"
       ]
@@ -2161,7 +2609,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.39,
+      "score": 2.21,
       "areas": []
     },
     {
@@ -2180,7 +2628,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.39,
+      "score": 2.21,
       "areas": []
     },
     {
@@ -2199,7 +2647,7 @@
       "tagMethod": "rules",
       "summary": "Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is…",
       "summaryBy": "feed",
-      "score": 2.39,
+      "score": 2.2,
       "areas": []
     },
     {
@@ -2218,7 +2666,7 @@
       "tagMethod": "source",
       "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has…",
       "summaryBy": "feed",
-      "score": 2.38,
+      "score": 2.2,
       "areas": []
     },
     {
@@ -2237,7 +2685,7 @@
       "tagMethod": "source",
       "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags…",
       "summaryBy": "feed",
-      "score": 2.38,
+      "score": 2.2,
       "areas": []
     },
     {
@@ -2256,7 +2704,7 @@
       "tagMethod": "rules",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.37,
+      "score": 2.19,
       "areas": []
     },
     {
@@ -2275,7 +2723,7 @@
       "tagMethod": "source",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "summaryBy": "feed",
-      "score": 3.35,
+      "score": 3.18,
       "areas": []
     },
     {
@@ -2294,7 +2742,7 @@
       "tagMethod": "source",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "summaryBy": "feed",
-      "score": 3.33,
+      "score": 3.17,
       "areas": []
     },
     {
@@ -2313,7 +2761,7 @@
       "tagMethod": "source",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "summaryBy": "feed",
-      "score": 3.33,
+      "score": 3.17,
       "areas": []
     },
     {
@@ -2332,7 +2780,7 @@
       "tagMethod": "source",
       "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
       "summaryBy": "feed",
-      "score": 2.32,
+      "score": 2.16,
       "areas": []
     },
     {
@@ -2352,7 +2800,7 @@
       "summary": "38 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50890206",
-      "score": 1.3,
+      "score": 1.16,
       "areas": [
         "automation"
       ]
@@ -2374,7 +2822,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 4.78,
+      "score": 4.65,
       "areas": []
     },
     {
@@ -2393,7 +2841,7 @@
       "tagMethod": "rules",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "summaryBy": "feed",
-      "score": 3.2,
+      "score": 3.11,
       "areas": []
     },
     {
@@ -2412,7 +2860,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.2,
+      "score": 2.11,
       "areas": []
     },
     {
@@ -2431,7 +2879,7 @@
       "tagMethod": "source",
       "summary": "Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output…",
       "summaryBy": "feed",
-      "score": 2.2,
+      "score": 2.1,
       "areas": []
     },
     {
@@ -2450,7 +2898,7 @@
       "tagMethod": "source",
       "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
       "summaryBy": "feed",
-      "score": 2.19,
+      "score": 2.1,
       "areas": []
     },
     {
@@ -2469,7 +2917,7 @@
       "tagMethod": "source",
       "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
       "summaryBy": "feed",
-      "score": 2.15,
+      "score": 2.08,
       "areas": []
     },
     {
@@ -2488,7 +2936,7 @@
       "tagMethod": "source",
       "summary": "0.128.0 (2026-12-13) ⚠ BREAKING CHANGES deps: make OpenCode and Docker npm opt-in and harden builds (#13102) Features cli: support ModelAudit 0.3.0 and SARIF baselines (#13194) (545ef0e) examples: add FLUX 3.1 image and video evals (#13134) (efe1ca7) examples: evaluate Qwen Audio 3.1 speech models (#13138) (2c90c72) plugins: ship the AI agent plugin with the npm package (#13107) (ed2ee43)…",
       "summaryBy": "feed",
-      "score": 3.13,
+      "score": 3.07,
       "areas": [
         "ai-testing"
       ]
@@ -2510,7 +2958,7 @@
       "summary": "259 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50871734",
-      "score": 1.11,
+      "score": 1.06,
       "areas": []
     },
     {
@@ -2529,7 +2977,7 @@
       "tagMethod": "source",
       "summary": "This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full…",
       "summaryBy": "feed",
-      "score": 2.1,
+      "score": 2.05,
       "areas": []
     },
     {
@@ -2548,7 +2996,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to…",
       "summaryBy": "feed",
-      "score": 2.1,
+      "score": 2.05,
       "areas": []
     },
     {
@@ -2568,7 +3016,7 @@
       "summary": "68 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50869666",
-      "score": 2.6,
+      "score": 2.55,
       "areas": []
     },
     {
@@ -2588,7 +3036,7 @@
       "summary": "50 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50868206",
-      "score": 2.59,
+      "score": 2.55,
       "areas": []
     },
     {
@@ -2607,7 +3055,7 @@
       "tagMethod": "source",
       "summary": "Community Wisdom 309",
       "summaryBy": "feed",
-      "score": 2.09,
+      "score": 2.04,
       "areas": []
     },
     {
@@ -2627,7 +3075,7 @@
       "tagMethod": "rules",
       "summary": "I priced 30 days of my Claude Code use at $5,929 on a $200 plan. Here's how to baseline your AI bill and the six levers that cut it without losing quality.",
       "summaryBy": "feed",
-      "score": 3.57,
+      "score": 3.54,
       "areas": []
     },
     {
@@ -2646,7 +3094,7 @@
       "tagMethod": "rules",
       "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
       "summaryBy": "feed",
-      "score": 2.06,
+      "score": 2.03,
       "areas": []
     },
     {
@@ -2664,9 +3112,9 @@
         "se"
       ],
       "tagMethod": "source",
-      "summary": "What's Changed Other changes Add an approvals policy by @mhegazy in #2155 Stop only if config can't be restored safely from the base branch by @mhegazy in #2139 Check flag values in gh.sh by @mhegazy in #2156 Build prompt text from GitHub's rendered HTML by @mhegazy in #2162 Full Changelog: v1.0.297...v1.0.298 (+15 earlier patches)",
+      "summary": "What's Changed Other changes Add an approvals policy by @mhegazy in #2155 Stop only if config can't be restored safely from the base branch by @mhegazy in #2139 Check flag values in gh.sh by @mhegazy in #2156 Build prompt text from GitHub's rendered HTML by @mhegazy in #2162 Full Changelog: v1.0.297...v1.0.298 (+13 earlier patches)",
       "summaryBy": "feed",
-      "score": 2.06,
+      "score": 2.03,
       "areas": []
     },
     {
@@ -2685,7 +3133,7 @@
       "tagMethod": "source",
       "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
       "summaryBy": "feed",
-      "score": 2.06,
+      "score": 2.03,
       "areas": []
     },
     {
@@ -2704,7 +3152,7 @@
       "tagMethod": "rules",
       "summary": "The nuance behind an aggregated eval score, and where evals go next.",
       "summaryBy": "feed",
-      "score": 2.05,
+      "score": 2.03,
       "areas": [
         "ai-testing"
       ]
@@ -2725,7 +3173,7 @@
       "tagMethod": "rules",
       "summary": "The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a…",
       "summaryBy": "feed",
-      "score": 2.05,
+      "score": 2.03,
       "areas": [
         "backend"
       ]
@@ -2746,7 +3194,7 @@
       "tagMethod": "rules",
       "summary": "Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3…",
       "summaryBy": "feed",
-      "score": 3.55,
+      "score": 3.53,
       "areas": []
     },
     {
@@ -2767,7 +3215,7 @@
       "summary": "103 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50859956",
-      "score": 2.55,
+      "score": 2.53,
       "areas": []
     },
     {
@@ -2786,7 +3234,7 @@
       "tagMethod": "rules",
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
       "summaryBy": "feed",
-      "score": 2.05,
+      "score": 2.03,
       "areas": [
         "backend"
       ]
@@ -2808,7 +3256,7 @@
       "summary": "487 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
-      "score": 4.55,
+      "score": 4.53,
       "areas": []
     },
     {
@@ -2827,7 +3275,7 @@
       "tagMethod": "source",
       "summary": "When we’re testing, we discover bugs, risks, issues, and curios. What’s a curio? You’ve probably just encountered one. I’m going to leave the answer unresolved for a bit. Bear with me. What are we doing when we’re testing? Jerry Weinberg put it neatly: we’re gathering information with the intention of informing a decision. What kinds of information, though? Well, bugs, obviously. In the Rapid…",
       "summaryBy": "feed",
-      "score": 2.05,
+      "score": 2.02,
       "areas": []
     },
     {
@@ -2846,7 +3294,7 @@
       "tagMethod": "source",
       "summary": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
       "summaryBy": "feed",
-      "score": 2.05,
+      "score": 2.02,
       "areas": []
     },
     {
@@ -2865,7 +3313,7 @@
       "tagMethod": "source",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "summaryBy": "feed",
-      "score": 4.05,
+      "score": 4.02,
       "areas": []
     },
     {
@@ -2885,7 +3333,7 @@
       "summary": "272 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
-      "score": 2.54,
+      "score": 2.52,
       "areas": []
     },
     {
@@ -2904,7 +3352,7 @@
       "tagMethod": "source",
       "summary": "Be prepared for the questions around the holidays",
       "summaryBy": "feed",
-      "score": 2.04,
+      "score": 2.02,
       "areas": []
     },
     {
@@ -2924,7 +3372,7 @@
       "tagMethod": "rules",
       "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
       "summaryBy": "feed",
-      "score": 3.04,
+      "score": 3.02,
       "areas": [
         "backend"
       ]
@@ -2946,7 +3394,7 @@
       "summary": "52 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50853105",
-      "score": 1.04,
+      "score": 1.02,
       "areas": [
         "backend"
       ]
@@ -2968,7 +3416,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 4.54,
+      "score": 4.52,
       "areas": []
     },
     {
@@ -2987,7 +3435,7 @@
       "tagMethod": "source",
       "summary": "Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the…",
       "summaryBy": "feed",
-      "score": 2.03,
+      "score": 2.02,
       "areas": []
     },
     {
@@ -3007,7 +3455,7 @@
       "tagMethod": "rules",
       "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.",
       "summaryBy": "feed",
-      "score": 3.03,
+      "score": 3.02,
       "areas": [
         "frontend"
       ]
@@ -3028,7 +3476,7 @@
       "tagMethod": "source",
       "summary": "Starting in Chrome 158, Chrome on Windows encodes video with Direct3D 12, adding hardware 10-bit, HDR, and 4:4:4 encoding for WebCodecs.",
       "summaryBy": "feed",
-      "score": 3.03,
+      "score": 3.02,
       "areas": [
         "frontend"
       ]
@@ -3050,7 +3498,7 @@
       "summary": "509 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
-      "score": 2.53,
+      "score": 2.52,
       "areas": []
     },
     {
@@ -3070,7 +3518,7 @@
       "summary": "192 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
-      "score": 1.03,
+      "score": 1.01,
       "areas": []
     },
     {
@@ -3087,9 +3535,9 @@
         "qa"
       ],
       "tagMethod": "source",
-      "summary": "Patch Changes #3683 b69810c Thanks @seanmcguire12! - Fix act and locators failing on XPaths that observe returns for SVG elements. #3683 b69810c Thanks @seanmcguire12! - Fix XPaths using local-name() or name() resolving to the wrong element on pages with a shadow root. (+1 earlier patch)",
+      "summary": "Patch Changes #3683 b69810c Thanks @seanmcguire12! - Fix act and locators failing on XPaths that observe returns for SVG elements. #3683 b69810c Thanks @seanmcguire12! - Fix XPaths using local-name() or name() resolving to the wrong element on pages with a shadow root.",
       "summaryBy": "feed",
-      "score": 0.53,
+      "score": 0.51,
       "areas": []
     },
     {
@@ -3108,7 +3556,7 @@
       "tagMethod": "rules",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.53,
+      "score": 3.51,
       "areas": []
     },
     {
@@ -3127,7 +3575,7 @@
       "tagMethod": "rules",
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "summaryBy": "feed",
-      "score": 3.03,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3146,7 +3594,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.03,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3165,7 +3613,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.03,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3184,7 +3632,7 @@
       "tagMethod": "source",
       "summary": "I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags…",
       "summaryBy": "feed",
-      "score": 2.03,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3203,7 +3651,7 @@
       "tagMethod": "source",
       "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float…",
       "summaryBy": "feed",
-      "score": 2.03,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3224,7 +3672,7 @@
       "tagMethod": "rules",
       "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
       "summaryBy": "feed",
-      "score": 2.03,
+      "score": 2.01,
       "areas": [
         "frontend"
       ]
@@ -3245,7 +3693,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.02,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3265,7 +3713,7 @@
       "summary": "64 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50842439",
-      "score": 2.52,
+      "score": 2.51,
       "areas": []
     },
     {
@@ -3284,7 +3732,7 @@
       "tagMethod": "source",
       "summary": "Detailed Changelogs by Component Java | Python | DotNet | Ruby | JavaScript What's Changed [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in #18374 [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in #18376 [rb] move the BiDi command overrides out of BiDiBridge into a BiDiCommands…",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": [
         "automation"
       ]
@@ -3305,7 +3753,7 @@
       "tagMethod": "rules",
       "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
       "summaryBy": "feed",
-      "score": 3.52,
+      "score": 3.51,
       "areas": []
     },
     {
@@ -3324,7 +3772,7 @@
       "tagMethod": "source",
       "summary": "The Ambassador Spotlight series puts the Cypress community's most generous members in the spotlight. Cypress Ambassadors are testers, developers, and educators who help others write better tests, whether on a conference stage, in a video tutorial or in a reply on the Cypress Discord. Each spotlight asks the same questions, and every Ambassador answers them differently. Learn more about the…",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": [
         "automation"
       ]
@@ -3346,7 +3794,7 @@
       "summary": "85 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50840859",
-      "score": 2.52,
+      "score": 2.51,
       "areas": []
     },
     {
@@ -3365,7 +3813,7 @@
       "tagMethod": "source",
       "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3384,7 +3832,7 @@
       "tagMethod": "source",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3403,7 +3851,7 @@
       "tagMethod": "source",
       "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3422,7 +3870,7 @@
       "tagMethod": "source",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3442,7 +3890,7 @@
       "tagMethod": "source",
       "summary": "Most coding agents come with a growing collection of tools, reminders, and workflow rules. Freehand, a project from Microsoft researchers, asks how much of that machinery a capable model actually needs. Its answer is deliberately small: one bash tool, an editable conversation file, and a meter showing time, tokens, and cost. The model decides how […] The post Freehand: What if the model managed…",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": [
         "backend"
       ]
@@ -3463,7 +3911,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.02,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3482,7 +3930,7 @@
       "tagMethod": "source",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3501,7 +3949,7 @@
       "tagMethod": "source",
       "summary": "Microsoft's Sumit Chauhan shipped Excel's agent at 57% when humans score 71%. The eval ladder before launch and the 3 numbers she reads every week after.",
       "summaryBy": "feed",
-      "score": 2.02,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3520,7 +3968,7 @@
       "tagMethod": "source",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3539,7 +3987,7 @@
       "tagMethod": "source",
       "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
       "summaryBy": "feed",
-      "score": 2.02,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3559,7 +4007,7 @@
       "tagMethod": "source",
       "summary": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them.",
       "summaryBy": "feed",
-      "score": 4.52,
+      "score": 4.51,
       "areas": []
     },
     {
@@ -3578,7 +4026,7 @@
       "tagMethod": "source",
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "summaryBy": "feed",
-      "score": 4.52,
+      "score": 4.51,
       "areas": []
     },
     {
@@ -3597,7 +4045,7 @@
       "tagMethod": "source",
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3617,7 +4065,7 @@
       "summary": "100 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50835970",
-      "score": 1.02,
+      "score": 1.01,
       "areas": [
         "backend"
       ]
@@ -3638,7 +4086,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.02,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -3658,7 +4106,7 @@
       "summary": "183 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
-      "score": 2.52,
+      "score": 2.51,
       "areas": []
     },
     {
@@ -3677,7 +4125,7 @@
       "tagMethod": "source",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": []
     },
     {
@@ -3696,7 +4144,7 @@
       "tagMethod": "rules",
       "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this reasoning in Gaberil. My final answer will be a plain integer, because the grader will read it…",
       "summaryBy": "feed",
-      "score": 3.52,
+      "score": 3.51,
       "areas": []
     },
     {
@@ -3716,7 +4164,7 @@
       "tagMethod": "rules",
       "summary": "CLI v3 lets your AI coding agent read production logs and data from the terminal. Commands run locally by default, and remote changes need your confirmation.",
       "summaryBy": "feed",
-      "score": 4.02,
+      "score": 4.01,
       "areas": [
         "backend"
       ]
@@ -3737,7 +4185,7 @@
       "tagMethod": "source",
       "summary": "You and your coding agent can now follow one request, or one user, across your Supabase logs.",
       "summaryBy": "feed",
-      "score": 3.02,
+      "score": 3.01,
       "areas": [
         "backend"
       ]
@@ -3758,7 +4206,7 @@
       "tagMethod": "rules",
       "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
       "summaryBy": "feed",
-      "score": 2.02,
+      "score": 2.01,
       "areas": []
     },
     {
@@ -4250,7 +4698,7 @@
       "summary": "55 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50819079",
-      "score": 2.51,
+      "score": 2.5,
       "areas": []
     },
     {
@@ -4269,7 +4717,7 @@
       "tagMethod": "source",
       "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now…",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4288,7 +4736,7 @@
       "tagMethod": "source",
       "summary": "AI Gateway Production Index — 2026 Year in Review In 2026, the token economy split into two primary races: one for the most capable model, and one for the highest-volume workloads. Closed-weight labs leapfrogged each other with model releases on the frontier, while leading open-weight models matured in capability and took a majority of volume. Anthropic received the most spend of any lab on AI…",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": []
     },
     {
@@ -4307,7 +4755,7 @@
       "tagMethod": "source",
       "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses…",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4326,7 +4774,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": [
         "backend"
       ]
@@ -4347,7 +4795,7 @@
       "tagMethod": "rules",
       "summary": "",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": [
         "ai-testing"
       ]
@@ -4368,7 +4816,7 @@
       "tagMethod": "source",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4387,7 +4835,7 @@
       "tagMethod": "source",
       "summary": "Frontend Focus #​770 — December 9, 2026 | Read on the web 🗓️ CSS Wrapped 2026 Chrome's annual look back at the year in CSS has landed, and it's a big one! Over 30 features have arrived and they're explained here across five categories. It's a great recap of new things gaining support, or already at our disposal, and includes code, demos, and a write-up of everything new, like: Scroll-Triggered…",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": [
         "frontend"
       ]
@@ -4408,7 +4856,7 @@
       "tagMethod": "rules",
       "summary": "A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4427,7 +4875,7 @@
       "tagMethod": "source",
       "summary": "I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser…",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4446,7 +4894,7 @@
       "tagMethod": "source",
       "summary": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing. Note: .NET 8 and .NET 9 reached end of support on November 10, 2026, and […] The post .NET and .NET Framework December 2026…",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": [
         "backend"
       ]
@@ -4467,7 +4915,7 @@
       "tagMethod": "source",
       "summary": "The people who will build the future with AI are still in the classroom. News headlines are telling them to be pessimistic about the future because the job market is changing fast and AI is automating all kinds of work. But I’ve never been more optimistic about the opportunity each new graduate has to make a lasting impact. AI is one of the most transformative technologies in history, and they…",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": []
     },
     {
@@ -4486,7 +4934,7 @@
       "tagMethod": "source",
       "summary": "In the Rapid Software Testing namespace, James Bach and I have a little critical thinking heuristic that we call the Pluralization Prybar. It’s fairly simple: when you are reading, hearing, or thinking of something expressed as one thing, consider plurals. Tom Waits, in a long-ago interview, was asked “When you’re acting in a film, how do you get to the truth of the character?” “Truths,” said…",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4505,7 +4953,7 @@
       "tagMethod": "rules",
       "summary": "",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": [
         "backend"
       ]
@@ -4526,7 +4974,7 @@
       "tagMethod": "rules",
       "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
       "summaryBy": "feed",
-      "score": 3.51,
+      "score": 3.5,
       "areas": []
     },
     {
@@ -4545,7 +4993,7 @@
       "tagMethod": "source",
       "summary": "Changelog: https://docs.cypress.io/app/references/changelog#16-5-1 (+1 earlier patch)",
       "summaryBy": "feed",
-      "score": 0.51,
+      "score": 0.5,
       "areas": [
         "automation"
       ]
@@ -4567,7 +5015,7 @@
       "tagMethod": "source",
       "summary": "Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup when you upgrade. The goal is simple: control which APIs […] The post Upgrade your declarative workflows…",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": [
         "backend"
       ]
@@ -4589,7 +5037,7 @@
       "summary": "584 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
-      "score": 2.51,
+      "score": 2.5,
       "areas": []
     },
     {
@@ -4608,7 +5056,7 @@
       "tagMethod": "source",
       "summary": "About This Episode: Are your AI agents writing tests that catch nothing? This episode is sponsored by RWX. More teams […]",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": [
         "automation"
       ]
@@ -4629,7 +5077,7 @@
       "tagMethod": "rules",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": []
     },
     {
@@ -4648,7 +5096,7 @@
       "tagMethod": "source",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": []
     },
     {
@@ -4667,7 +5115,7 @@
       "tagMethod": "source",
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": []
     },
     {
@@ -4686,7 +5134,7 @@
       "tagMethod": "rules",
       "summary": "The term “software factory” is getting very popular – even though nobody’s building fully autonomous “factories”. Software factories were tried decades before: will things be different this time?",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4705,7 +5153,7 @@
       "tagMethod": "source",
       "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4725,7 +5173,7 @@
       "summary": "59 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
-      "score": 2.51,
+      "score": 2.5,
       "areas": []
     },
     {
@@ -4744,7 +5192,7 @@
       "tagMethod": "source",
       "summary": "Cypress Cloud now gives you what you need to automate around your test runs, from completing runs programmatically to re-running only the tests that failed last time. Learn eight small systems you can build on top of it, each with an example, a diagram, and links to the docs.",
       "summaryBy": "feed",
-      "score": 3.01,
+      "score": 3,
       "areas": [
         "automation"
       ]
@@ -4765,7 +5213,7 @@
       "tagMethod": "source",
       "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4786,7 +5234,7 @@
       "summary": "1046 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
-      "score": 2.51,
+      "score": 2.5,
       "areas": []
     },
     {
@@ -4805,7 +5253,7 @@
       "tagMethod": "source",
       "summary": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4824,7 +5272,7 @@
       "tagMethod": "source",
       "summary": "But it’s not procrastination....",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4843,7 +5291,7 @@
       "tagMethod": "source",
       "summary": "Listen to this episode on: Spotify | Apple Podcasts In a recent episode, Teresa Torres wondered whether continuous discovery can really work at the organizational level. This time, she's back with the start of an answer — and it begins by admitting a popular belief might be wrong. Petra",
       "summaryBy": "feed",
-      "score": 2.01,
+      "score": 2,
       "areas": []
     },
     {
@@ -4863,7 +5311,7 @@
       "tagMethod": "source",
       "summary": "Centralized Management is out of beta. Compliance API keys restricted to one organization can read more of the Activity Feed.",
       "summaryBy": "feed",
-      "score": 5.51,
+      "score": 5.5,
       "areas": []
     },
     {
@@ -4883,7 +5331,7 @@
       "tagMethod": "source",
       "summary": "You can now connect your .NET applications to remote agents built by other teams, partners, or vendors – on any framework, in any language – through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feature-complete and we don’t expect significant […] The post A2A Agent for .NET Reaches Release…",
       "summaryBy": "feed",
-      "score": 4.01,
+      "score": 4,
       "areas": [
         "backend"
       ]
@@ -11123,572 +11571,6 @@
       "summary": "which isn’t as nuts as it sounds...",
       "summaryBy": "feed",
       "score": 2,
-      "areas": []
-    },
-    {
-      "id": "6687f7be62c3",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "firstSeenAt": "2026-11-20T14:14:54.037Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": []
-    },
-    {
-      "id": "f0a746966ded",
-      "title": "[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender",
-      "sourceId": "latent-space",
-      "sourceName": "Latent Space",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-19T07:07:43.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "November 18, 2026 — Google’s middle tier scores 61 on the Intelligence Index. Plus, Anthropic prices its IPO at $83.",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "48cd8de2ceff",
-      "title": "Fable: Written, painted and directed by Claude Fable 5.2",
-      "url": "https://claudia.gallery/fable",
-      "sourceId": "hn-claude",
-      "sourceName": "Hacker News · Claude",
-      "tier": "community",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:18:18Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "claude"
-      ],
-      "tagMethod": "source",
-      "summary": "60 points on Hacker News.",
-      "summaryBy": "feed",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50554269",
-      "score": 4.5,
-      "areas": []
-    },
-    {
-      "id": "4b08ec50268e",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-20T14:14:54.037Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": []
-    },
-    {
-      "id": "a2fb00344062",
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-20T14:14:54.037Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": []
-    },
-    {
-      "id": "cb99e2baa62e",
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-20T14:14:54.037Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": []
-    },
-    {
-      "id": "e29ac258c013",
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-20T14:14:54.037Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "rules",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": []
-    },
-    {
-      "id": "72e9a6084382",
-      "title": "Gemini 4 Neon 🚀, Genie 4 worlds 🌍, AI designs chips 🔬",
-      "url": "https://tldr.tech/ai/2026-11-19",
-      "sourceId": "tldr-ai",
-      "sourceName": "TLDR AI",
-      "tier": "editorial",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "7e3b7280c9c8",
-      "title": "Time-travel debugging for Node",
-      "url": "https://nodeweekly.com/issues/648",
-      "sourceId": "node-weekly",
-      "sourceName": "Node Weekly",
-      "tier": "editorial",
-      "type": "news",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "fs"
-      ],
-      "tagMethod": "source",
-      "summary": "#​648 — November 19, 2026 Read on the Web 🤖 node-skills: Teach Your Coding Agent About Modern Node.js — LLMs can fail to use features that Node has recently added unless you provide a little extra guidance. James's agent skills augment your harness with the likes of node:sqlite, node:ffi, the permission model and new test runner features. James M Snell Build AI Agents That Don’t Burn Your Token…",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": [
-        "backend"
-      ]
-    },
-    {
-      "id": "a4ea85254a88",
-      "title": "How Public Evals Work and Fail, and What Should Change",
-      "url": "https://eugeneyan.com/writing/public-evals",
-      "sourceId": "eugene-yan",
-      "sourceName": "Eugene Yan",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "firstSeenAt": "2026-11-22T13:30:33.982Z",
-      "roles": [
-        "qa"
-      ],
-      "tagMethod": "rules",
-      "summary": "How to read eval scores and what to question, from a teardown of 12 benchmarks.",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": [
-        "ai-testing"
-      ]
-    },
-    {
-      "id": "c3c7756f62d4",
-      "title": "llm-gemini 0.38",
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini",
-      "sourceId": "simon-willison",
-      "sourceName": "Simon Willison",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T23:59:20.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st…",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "79b71893e69d",
-      "title": "An updated Clairic and Clairic-flash are now open-weight, from the new Workers AI Superintelligence team",
-      "url": "https://blog.cloudflare.com/open-clairic",
-      "sourceId": "cloudflare-blog",
-      "sourceName": "Cloudflare blog",
-      "tier": "official",
-      "type": "article",
-      "publishedAt": "2026-11-18T22:00:00.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "fs"
-      ],
-      "tagMethod": "source",
-      "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": [
-        "backend"
-      ]
-    },
-    {
-      "id": "635f9c47ae26",
-      "title": "promptfoo 0.126.0",
-      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.126.0",
-      "sourceId": "promptfoo-releases",
-      "sourceName": "promptfoo releases",
-      "tier": "official",
-      "type": "release",
-      "publishedAt": "2026-11-18T20:59:28.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "qa"
-      ],
-      "tagMethod": "source",
-      "summary": "0.126.0 (2026-11-18) Before upgrading Derived metrics. Check string formulas in derivedMetrics. Arithmetic, comparisons, ternaries and score names such as __count still work. Function calls, property access, assignments and formulas longer than 1,024 characters now stop the evaluation before any test cases run. For example, replace max(a, b) with a > b ? a : b. For more complex logic, use a…",
-      "summaryBy": "feed",
-      "score": 3,
-      "areas": [
-        "ai-testing"
-      ]
-    },
-    {
-      "id": "f689168723dc",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face blog",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T19:54:56.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "496fe2ce2e5b",
-      "title": "code-scan-action: 0.2.3",
-      "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3",
-      "sourceId": "promptfoo-releases",
-      "sourceName": "promptfoo releases",
-      "tier": "official",
-      "type": "release",
-      "publishedAt": "2026-11-18T19:00:08.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "qa"
-      ],
-      "tagMethod": "source",
-      "summary": "0.2.3 (2026-11-18) Changes Full-repository scans use the patched filesystem MCP server 2.3.0 and can share eligible committed text files from the compared revision with the hosted scanner. Working-tree changes and untracked files stay outside that snapshot. Set diffsOnly: true in the scan configuration to share only the Git diff. The action runs the scanner with its bundled Node.js 24 runtime…",
-      "summaryBy": "feed",
-      "score": 0.5,
-      "areas": []
-    },
-    {
-      "id": "75623b38e68b",
-      "title": "Why your fine-tuning job takes longer than the FLOPs say",
-      "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face blog",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T18:53:43.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "rules",
-      "summary": "",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "f7bfd04d6028",
-      "title": "Software factories and code reviews with Harjot Gill",
-      "url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
-      "sourceId": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T18:08:52.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "rules",
-      "summary": "CodeRabbit CEO Harjot Gill explains how he shipped over 5,000 pull requests in a month, why he believes human code review is dead, and what he gets from spending $250,000 a month on AI.",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "630b41be4a2b",
-      "title": "datasette-arrows 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows",
-      "sourceId": "simon-willison",
-      "sourceName": "Simon Willison",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T17:09:59.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those two file formats support streaming data in chunks. The register_output_renderer() plugin hook can now be used to…",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "8e6075d168e0",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google AI blog",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-18T17:00:00.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "summaryBy": "feed",
-      "score": 4,
-      "areas": []
-    },
-    {
-      "id": "0bd7a28301d2",
-      "title": "\"Anthropic Is Not a Safe AI Company\" – Coalition Challenges Anthropic Safety",
-      "url": "https://businesswire.com/news/home/20261118974464/en/Anthropic-is-Not-a-Safe-AI-Company---Broad-Coalition-of-Scientists-Legal-Scholars-and-Tech-Leaders-Challenge-Anthropics-Safety-Branding-Ahead-of-IPO",
-      "sourceId": "hn-claude",
-      "sourceName": "Hacker News · Claude",
-      "tier": "community",
-      "type": "news",
-      "publishedAt": "2026-11-18T16:41:22Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "claude"
-      ],
-      "tagMethod": "source",
-      "summary": "135 points on Hacker News.",
-      "summaryBy": "feed",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50548485",
-      "score": 2.5,
-      "areas": []
-    },
-    {
-      "id": "b397f013e77f",
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo",
-      "sourceId": "hn-claude",
-      "sourceName": "Hacker News · Claude",
-      "tier": "community",
-      "type": "news",
-      "publishedAt": "2026-11-18T15:59:04Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "claude"
-      ],
-      "tagMethod": "source",
-      "summary": "51 points on Hacker News.",
-      "summaryBy": "feed",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50547901",
-      "score": 2.5,
-      "areas": []
-    },
-    {
-      "id": "569017a70fd8",
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg",
-      "sourceId": "simon-willison",
-      "sourceName": "Simon Willison",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T15:58:27.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "During the time these agents converted 185,000 lines of C code into 340,000 lines of Rust code (I counted), we merged over 300 commits in the actual curl project. We actually improved curl during these a little more than three weeks. A little over 200 bugfixes actually. 200 bugfixes that none of those rust rewrites have. We also fixed a few vulnerabilities. In another month we have done another…",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "4510621dd9db",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites",
-      "sourceId": "hn-testing",
-      "sourceName": "Hacker News · Testing",
-      "tier": "community",
-      "type": "news",
-      "publishedAt": "2026-11-18T15:09:16Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "qa"
-      ],
-      "tagMethod": "source",
-      "summary": "57 points on Hacker News.",
-      "summaryBy": "feed",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50547236",
-      "score": 1,
-      "areas": []
-    },
-    {
-      "id": "bf1424b145e4",
-      "title": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-      "url": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face blog",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T15:00:23.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "source",
-      "summary": "",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "358ebcd58de3",
-      "title": "The PSF end-of-year fundraiser",
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser",
-      "sourceId": "simon-willison",
-      "sourceName": "Simon Willison",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T14:44:48.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "se"
-      ],
-      "tagMethod": "rules",
-      "summary": "With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. If your company or your work benefits from Python, please consider donating this year! The PSF looks after the IP behind Python, operates PyPI, sponsors core developer sprints, supports community events (including…",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "19d24449de7d",
-      "title": "Grab My Personal Annual Review Claude Code Plugin",
-      "url": "https://producttalk.org/personal-annual-review-claude-code-plugin",
-      "sourceId": "product-talk",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T14:05:00.000Z",
-      "firstSeenAt": "2026-11-18T14:25:12.039Z",
-      "roles": [
-        "claude",
-        "pm"
-      ],
-      "tagMethod": "rules",
-      "summary": "",
-      "summaryBy": "feed",
-      "score": 3.5,
-      "areas": []
-    },
-    {
-      "id": "1e6b15e0e845",
-      "title": "Data Contracts",
-      "url": "https://martinfowler.com/articles/data-contracts.html",
-      "sourceId": "martin-fowler",
-      "sourceName": "Martin Fowler",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T14:02:00.000Z",
-      "firstSeenAt": "2026-11-18T14:25:12.039Z",
-      "roles": [
-        "fs"
-      ],
-      "tagMethod": "source",
-      "summary": "are a way to describe the contents and guarantees of datasets. Simon Harrer and Arif Wider describe in detail what they are and how to use them. They apply practices from API design to data by treating them as data-providing services - such as data products - whose interfaces we want to define as clearly as possible. This approach significantly increases the robustness of large-scale data…",
-      "summaryBy": "feed",
-      "score": 2,
-      "areas": []
-    },
-    {
-      "id": "a7919d7e054b",
-      "title": "My Personal Annual Review Process (Now a Claude Code Plugin)",
-      "url": "https://producttalk.org/personal-annual-review",
-      "sourceId": "product-talk",
-      "sourceName": "Product Talk (Teresa Torres)",
-      "tier": "editorial",
-      "type": "article",
-      "publishedAt": "2026-11-18T14:00:00.000Z",
-      "firstSeenAt": "2026-11-18T14:25:12.039Z",
-      "roles": [
-        "claude",
-        "pm"
-      ],
-      "tagMethod": "rules",
-      "summary": "Every December, I reflect on my year and plan the next. I share 4 exercises in my personal annual review, plus a Claude Code plugin.",
-      "summaryBy": "feed",
-      "score": 3.5,
-      "areas": []
-    },
-    {
-      "id": "25c96fa5a216",
-      "title": "Anthropic prices initial public offering",
-      "url": "https://anthropic.com/news/anthropic-prices-initial-public-offering",
-      "sourceId": "anthropic-news",
-      "sourceName": "Anthropic News",
-      "tier": "official",
-      "type": "news",
-      "publishedAt": "2026-11-18T12:00:00.000Z",
-      "firstSeenAt": "2026-11-19T14:36:32.287Z",
-      "roles": [
-        "claude"
-      ],
-      "tagMethod": "source",
-      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-      "summaryBy": "feed",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50553843",
-      "score": 5,
       "areas": []
     }
   ]
