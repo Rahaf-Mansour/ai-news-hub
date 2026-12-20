@@ -1,7 +1,185 @@
 {
   "month": "2026-12",
-  "count": 434,
+  "count": 444,
   "items": [
+    {
+      "id": "b34e890b7dde",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-19T23:56:01.000Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7bbd39d1de25",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T22:47:07Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "792 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50971112"
+    },
+    {
+      "id": "4f6bc478807e",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "23904829fbf7",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "261 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50970379"
+    },
+    {
+      "id": "682b1e9d3210",
+      "title": "Why Anthropic is in panic now",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T16:39:31Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "53 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50966878"
+    },
+    {
+      "id": "d608a5b0482f",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "1929 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50966598"
+    },
+    {
+      "id": "3da340162b45",
+      "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+      "url": "https://lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-19T16:10:03.000Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Community Wisdom 310",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c8674f293dc3",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T14:06:24Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "2478 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50965083"
+    },
+    {
+      "id": "92c3c7709d0a",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T13:39:22Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "337 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964854"
+    },
+    {
+      "id": "a1a197df4e34",
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-19T12:36:06Z",
+      "firstSeenAt": "2026-12-20T11:00:06.061Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "90 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964415"
+    },
     {
       "id": "9ba928d6201d",
       "title": "How to Build a Software Factory as a PM",
