@@ -1,7 +1,151 @@
 {
   "month": "2026-12",
-  "count": 444,
+  "count": 453,
   "items": [
+    {
+      "id": "61da5091a3f2",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T09:32:34Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "551 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50988103"
+    },
+    {
+      "id": "56d175c4996f",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T03:09:08Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "287 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984921"
+    },
+    {
+      "id": "583964678885",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "555 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984048"
+    },
+    {
+      "id": "708d1046f034",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T00:50:08Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "541 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983734"
+    },
+    {
+      "id": "eac6358bcb59",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "577 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983657"
+    },
+    {
+      "id": "35e85e644809",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-20T23:50:36Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "1536 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983207"
+    },
+    {
+      "id": "d1d09a2cb41d",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-20T22:50:17.000Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "rules",
+      "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "293a93e68933",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-20T12:37:23Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "1588 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50976255"
+    },
     {
       "id": "b34e890b7dde",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -1024,6 +1168,23 @@
       ],
       "tagMethod": "rules",
       "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "6b8943434212",
+      "title": "Polyfill view transitions with view-transitions-mock",
+      "url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+      "sourceId": "chrome-devs",
+      "sourceName": "Chrome for Developers",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "firstSeenAt": "2026-12-21T13:23:56.561Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Scoped View Transitions",
       "summaryBy": "feed"
     },
     {
