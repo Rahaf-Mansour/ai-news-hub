@@ -1,7 +1,529 @@
 {
   "month": "2026-12",
-  "count": 453,
+  "count": 489,
   "items": [
+    {
+      "id": "b441cd3bb972",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T07:34:38Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "585 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "id": "6a204b9f7d4e",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T06:05:14Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "888 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002442"
+    },
+    {
+      "id": "27b1f68b201b",
+      "title": "Claude Code v2.1.355",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-22T05:55:45.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "47ee5c7a801b",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T03:18:21.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "beabcd4d735e",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T02:25:42Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "570 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000903"
+    },
+    {
+      "id": "73ecc1a3f729",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T02:18:16Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "813 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000839"
+    },
+    {
+      "id": "24ed13287066",
+      "title": "Bun 1.5 compiles JavaScript to machine code",
+      "url": "https://javascriptweekly.com/issues/816",
+      "sourceId": "javascript-weekly",
+      "sourceName": "JavaScript Weekly",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "fs",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "#​816 — December 22, 2026 Read on the Web 🎄 Welcome to the final JSW of 2026. There are a few big news items, but then we're diving into a look back at how the year shaped up for JavaScript and the links you clicked most. We'll be back again on January 5. Thanks for reading! :-) __ Your editor, Peter Cooper JavaScript Weekly Bun 1.5 Released with Ahead-of-Time Compilation — bun compile can…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "cc61d6e21455",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7f261ffd7950",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent…",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50999634"
+    },
+    {
+      "id": "8a04e37ac608",
+      "title": "Test Replay now shows native popovers and modal dialogs as your browser does",
+      "url": "https://cypress.io/blog/test-replay-now-shows-native-popovers-and-modal-dialogs-as-your-browser-does",
+      "sourceId": "cypress-blog",
+      "sourceName": "Cypress blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-21T22:11:24.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Test Replay now shows native popovers and modal dialogs open, layered in the right order, and above the rest of the page. Cypress Accessibility and UI Coverage see the same view, so your reports match what users saw.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "73a0909175e9",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "url": "https://lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T21:09:52.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude",
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5de1f1e11bfb",
+      "title": "“All Code Is a Liability.” No It Isn’t, Dammit.",
+      "url": "https://developsense.com/blog/2026/12/all-code-is-a-liability-no-it-isnt-dammit",
+      "sourceId": "developsense",
+      "sourceName": "DevelopSense (Michael Bolton)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T20:45:26.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "For the last many years, certain pundits have been claiming falsely that all code is a liability, not an asset. Most alarmingly, as I’ve just noticed, Cory Doctorow, a man I deeply respect and admire, made the same argument in January 2026. I love pretty much everything about this essay except the false claim. If you’re doing something with it, code is an asset. Bad code, defective code, and…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "404c26785979",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "url": "https://lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T20:38:06.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude",
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "83de79c27156",
+      "title": "Fragments: December 21",
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "sourceId": "martin-fowler",
+      "sourceName": "Martin Fowler",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T20:38:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "36f9c5d3a1ce",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T20:27:51.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4d6465fcf69d",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "048c2f4d8119",
+      "title": "Claude Code v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "95ec041f5395",
+      "title": "QR scanning, photo effects, and live filters in CameraView v9",
+      "url": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
+      "sourceId": "dotnet-blog",
+      "sourceName": ".NET Blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-21T18:05:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Scan QR codes, resize captured photos, and filter the live viewfinder with CameraView v9.0.0 for .NET MAUI. The post QR scanning, photo effects, and live filters in CameraView v9 appeared first on .NET Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d7185ea5b9e1",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face blog",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "814daff05d78",
+      "title": "AI for PMs in 2027.",
+      "url": "https://news.aakashg.com/p/ai-usage-ladder",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T16:57:07.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "The five rungs of AI usage in 2027, from ad hoc prompting to managing a team of agents, plus how Sprig's CEO screens PMs on AI.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5ee45df49d7e",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "9705c15bfffb",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "b2314f97e658",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "72623fe19413",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T14:47:45Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "900 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50991352"
+    },
+    {
+      "id": "6c6bf9729b70",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "25bdaed36813",
+      "title": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-21-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6. (+8 more)",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "34ea1fa977bb",
+      "title": "Four rows of circular cutouts on a black background reveal a sky fading from blue to orange.",
+      "url": "https://anthropic.com/news/updating-claudes-constitution",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "Policy",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4600b918ad26",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "Announcements",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "54e59e78cd45",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://anthropic.com/news/piloting-a-speed-limit",
+      "sourceId": "anthropic-news",
+      "sourceName": "Anthropic News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "summaryBy": "feed"
+    },
     {
       "id": "61da5091a3f2",
       "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
@@ -19,6 +541,40 @@
       "summary": "551 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50988103"
+    },
+    {
+      "id": "161319e6b534",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f63c4d8b71c5",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summaryBy": "feed"
     },
     {
       "id": "56d175c4996f",
@@ -92,6 +648,57 @@
       "summary": "577 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=50983657"
+    },
+    {
+      "id": "1c9692f31592",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "996a2b0ffaad",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ec5f6030d828",
+      "title": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+      "url": "https://tldr.tech/ai/2026-12-21",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
     },
     {
       "id": "35e85e644809",
@@ -961,6 +1568,23 @@
       ],
       "tagMethod": "source",
       "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "b1c366397cab",
+      "title": "What’s new for AI in .NET 11",
+      "url": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
+      "sourceId": "dotnet-blog",
+      "sourceName": ".NET Blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-17T18:05:00.000Z",
+      "firstSeenAt": "2026-12-22T12:53:24.913Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "The .NET AI building blocks grew beyond chat in the .NET 11 release cycle. See what's new for models, decisions, documents, vector data, speech, tools, and MCP. The post What’s new for AI in .NET 11 appeared first on .NET Blog.",
       "summaryBy": "feed"
     },
     {
