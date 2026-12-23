@@ -1,7 +1,388 @@
 {
   "month": "2026-12",
-  "count": 489,
+  "count": 516,
   "items": [
+    {
+      "id": "159039f440af",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "1dbe473a8056",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T08:07:08Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "515 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51019938"
+    },
+    {
+      "id": "12b229bd6784",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "521a7ef8dcb3",
+      "title": "Claude Code v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-23T03:05:04.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "3c5d6e38e539",
+      "title": "Run Cypress specs in parallel with workers and shards",
+      "url": "https://cypress.io/blog/run-cypress-specs-in-parallel-with-workers-and-shards",
+      "sourceId": "cypress-blog",
+      "sourceName": "Cypress blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-23T01:28:12.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Running specs in parallel helps your test runs complete faster and is a common pattern to adopt for test suites as they grow. Until now, there have been two main ways to run Cypress tests in parallel: 1. Manage it yourself by dividing up your specs into distinct sets, running them independently, and combining the results. 2. Use the orchestrator and load balancer from Cypress Cloud, which…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "eff79595bb5b",
+      "title": "Cypress v16.7.0",
+      "url": "https://github.com/cypress-io/cypress/releases/tag/v16.7.0",
+      "sourceId": "cypress-releases",
+      "sourceName": "Cypress releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-23T00:42:26.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Changelog: https://docs.cypress.io/app/references/changelog#16-7-0",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "90ff70746455",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "rules",
+      "summary": "Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "2b54b79156e8",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "8301f0fa3472",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0528f9c21a41",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7d1b345beea8",
+      "title": "Claude Code v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-22T18:45:18.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "817f3317d116",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T17:21:32Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude",
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "652 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+      "id": "cf6d5288e36e",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "sourceId": "cloudflare-blog",
+      "sourceName": "Cloudflare blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c67b02ddb01b",
+      "title": "Robot Framework Tests, Reuse Them for Performance Testing with Dave Amies",
+      "url": "https://testguild.com/podcast/a617-dave",
+      "sourceId": "testguild",
+      "sourceName": "TestGuild",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T16:01:57.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "About This Episode Yes, if your functional tests are written in Robot Framework, you can reuse them for performance testing […]",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "dbd5e947011a",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "06640b615122",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T15:35:03.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "34ce8cf3de53",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T13:31:57.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "5c6eb5b97935",
+      "title": "Designing AI Recommendations Users Can Own",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+      "sourceId": "smashing",
+      "sourceName": "Smashing Magazine",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "670732621452",
+      "title": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-22-2026",
+      "sourceId": "claude-release-notes",
+      "sourceName": "Claude Platform release notes",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. These reports now show some costs during the month instead of after it closes. (+1 more)",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "c9d64ce30dbb",
+      "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
+      "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T11:09:18Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "80 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51004897"
+    },
     {
       "id": "b441cd3bb972",
       "title": "I'm canceling my Anthropic Max subscription",
@@ -19,6 +400,24 @@
       "summary": "585 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=51002983"
+    },
+    {
+      "id": "4df21df891e2",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T07:21:28Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "1329 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002896"
     },
     {
       "id": "6a204b9f7d4e",
@@ -125,6 +524,40 @@
       ],
       "tagMethod": "rules",
       "summary": "#​816 — December 22, 2026 Read on the Web 🎄 Welcome to the final JSW of 2026. There are a few big news items, but then we're diving into a look back at how the year shaped up for JavaScript and the links you clicked most. We'll be back again on January 5. Thanks for reading! :-) __ Your editor, Peter Cooper JavaScript Weekly Bun 1.5 Released with Ahead-of-Time Compilation — bun compile can…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "28d968d7b7b0",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "32bec2de0d3b",
+      "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+      "url": "https://tldr.tech/ai/2026-12-22",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
       "summaryBy": "feed"
     },
     {
@@ -421,6 +854,24 @@
       "summaryBy": "feed"
     },
     {
+      "id": "2b4f865978a7",
+      "title": "Next.js now supports Go route handlers",
+      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T15:26:51Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "54 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50991945"
+    },
+    {
       "id": "72623fe19413",
       "title": "I hope Anthropic don’t bring an end to our luck",
       "url": "https://simmsreeve.com/blog/lucky",
@@ -574,6 +1025,23 @@
       ],
       "tagMethod": "source",
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7ffa6156e451",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-21T04:55:00.000Z",
+      "firstSeenAt": "2026-12-23T12:34:06.396Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint…",
       "summaryBy": "feed"
     },
     {
