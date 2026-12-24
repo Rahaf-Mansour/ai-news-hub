@@ -1,7 +1,163 @@
 {
   "month": "2026-12",
-  "count": 516,
+  "count": 532,
   "items": [
+    {
+      "id": "28d6296fcf06",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e66e91e63621",
+      "title": "Claude Code v2.1.358",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "sourceId": "claude-code-releases",
+      "sourceName": "Claude Code releases",
+      "tier": "official",
+      "type": "release",
+      "publishedAt": "2026-12-24T03:55:01.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0ab801a7b36f",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-23T23:55:15.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "004b0485ead9",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation",
+      "sourceId": "cloudflare-blog",
+      "sourceName": "Cloudflare blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0421ea39a5d6",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "20ccfdd92c9f",
+      "title": "How we built Vercel Racing Club",
+      "url": "https://vercel.com/blog/how-we-built-vercel-racing-club",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-23T14:47:31.424Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "(VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.Vercel Racing Club The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models. Eight different models run an optimization loop where they write a program that drives a car, collect telemetry from test races to learn what…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a1fa4feb96a2",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T13:19:20Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "587 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022703"
+    },
+    {
+      "id": "3c5629849084",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-23T13:02:43.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "pm",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f825cde9755c",
+      "title": "The Pragmatic Engineer in 2026",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-23T13:02:41.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech",
+      "summaryBy": "feed"
+    },
     {
       "id": "159039f440af",
       "title": "Quoting Boris Cherny",
@@ -107,6 +263,57 @@
       "summaryBy": "feed"
     },
     {
+      "id": "11af01232ac1",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "47c8b3394061",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a305c97aeadc",
+      "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+      "url": "https://tldr.tech/ai/2026-12-23",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
       "id": "90ff70746455",
       "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
@@ -208,6 +415,42 @@
       "tagMethod": "source",
       "summary": "What's changed Bug fixes and reliability improvements",
       "summaryBy": "feed"
+    },
+    {
+      "id": "a3020c32e904",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T18:13:58Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "532 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010756"
+    },
+    {
+      "id": "7b480c91428f",
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "353 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010557"
     },
     {
       "id": "817f3317d116",
@@ -454,6 +697,24 @@
       "tagMethod": "source",
       "summary": "What's changed Bug fixes and reliability improvements",
       "summaryBy": "feed"
+    },
+    {
+      "id": "dabee13d6878",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T03:33:41Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "277 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51001448"
     },
     {
       "id": "47ee5c7a801b",
@@ -733,6 +994,24 @@
       "tagMethod": "source",
       "summary": "What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model…",
       "summaryBy": "feed"
+    },
+    {
+      "id": "7a9108268539",
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-21T18:40:23Z",
+      "firstSeenAt": "2026-12-24T12:42:25.028Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "410 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50994725"
     },
     {
       "id": "a1a890e0b687",
