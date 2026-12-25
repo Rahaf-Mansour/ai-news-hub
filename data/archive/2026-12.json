@@ -1,7 +1,94 @@
 {
   "month": "2026-12",
-  "count": 532,
+  "count": 550,
   "items": [
+    {
+      "id": "ed83923066fc",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "59d5a3eff443",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "4f51a83d38ad",
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-24T22:16:21Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "108 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043481"
+    },
+    {
+      "id": "95985c5aa5dc",
+      "title": "The Ultimate Guide to Managing a Team of Agents",
+      "url": "https://news.aakashg.com/p/grok-bot-for-pms",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-24T20:38:35.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude",
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "Which AI agents a PM should set up first, three learning loops that improve them every week, and Claude Code vs Grok Bot vs Hermes.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "a32d39abb7d4",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "summaryBy": "feed"
+    },
     {
       "id": "28d6296fcf06",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
@@ -17,6 +104,40 @@
       ],
       "tagMethod": "rules",
       "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "63011f7c0b01",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for , someone on our team had to run each version locally, take a screenshot, and send it back with notes. We wanted our agents to be able…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "fe61e4547002",
+      "title": "Nitro v3 on Vercel",
+      "url": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "sourceId": "vercel-blog",
+      "sourceName": "Vercel blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "Nitro v3 is , and already in production at Vercel. stable Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms. We’re running Workflow Server, the backend for…",
       "summaryBy": "feed"
     },
     {
@@ -38,6 +159,23 @@
       "summaryBy": "feed"
     },
     {
+      "id": "72866cfa03c2",
+      "title": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+      "url": "https://tldr.tech/ai/2026-12-24",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
       "id": "0ab801a7b36f",
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
@@ -55,6 +193,42 @@
       "summaryBy": "feed"
     },
     {
+      "id": "ed787b969499",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "102 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028795"
+    },
+    {
+      "id": "cba8da7cafae",
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T20:23:53Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "61 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028412"
+    },
+    {
       "id": "004b0485ead9",
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation",
@@ -70,6 +244,42 @@
       "tagMethod": "source",
       "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
       "summaryBy": "feed"
+    },
+    {
+      "id": "d398d128310b",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T19:02:35Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "141 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027369"
+    },
+    {
+      "id": "d4896ba89d60",
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T16:13:27Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "261 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025030"
     },
     {
       "id": "0421ea39a5d6",
@@ -104,6 +314,24 @@
       "tagMethod": "source",
       "summary": "(VRC) is a racing game you play in your browser. Pick a circuit, pick a rival, and race.Vercel Racing Club The drivers you compete against are the unusual part. Instead of racing other human players, you race against driver programs trained by AI models. Eight different models run an optimization loop where they write a program that drives a car, collect telemetry from test races to learn what…",
       "summaryBy": "feed"
+    },
+    {
+      "id": "cd8a3e583269",
+      "title": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T14:17:17Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "136 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51023360"
     },
     {
       "id": "a1fa4feb96a2",
@@ -159,6 +387,24 @@
       "summaryBy": "feed"
     },
     {
+      "id": "dfab52972b91",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T12:58:14Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "120 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022452"
+    },
+    {
       "id": "159039f440af",
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
@@ -209,6 +455,42 @@
       "tagMethod": "source",
       "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
       "summaryBy": "feed"
+    },
+    {
+      "id": "f73cadd1f18e",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T06:40:37Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "231 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51019266"
+    },
+    {
+      "id": "e413b28df911",
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "url": "https://news.ycombinator.com/item?id=51018893",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-23T05:48:59Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "71 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51018893"
     },
     {
       "id": "521a7ef8dcb3",
@@ -382,6 +664,24 @@
       "summaryBy": "feed"
     },
     {
+      "id": "cb810989b9de",
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T19:56:29Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "226 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012335"
+    },
+    {
       "id": "aeb6ccc70b9b",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -451,6 +751,24 @@
       "summary": "353 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=51010557"
+    },
+    {
+      "id": "a43f31c48af5",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://garygitton.com/notes/rattle-lineage-audit",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-22T17:56:45Z",
+      "firstSeenAt": "2026-12-25T12:29:28.780Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "238 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010508"
     },
     {
       "id": "817f3317d116",
