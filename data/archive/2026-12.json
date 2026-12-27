@@ -1,7 +1,95 @@
 {
   "month": "2026-12",
-  "count": 558,
+  "count": 564,
   "items": [
+    {
+      "id": "7a3ce2f4b986",
+      "title": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-27T06:47:44Z",
+      "firstSeenAt": "2026-12-27T11:57:46.299Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "54 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51071138"
+    },
+    {
+      "id": "ad268cda06aa",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "url": "https://github.com/ghassan-gaidi/parrot",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-27T04:11:48Z",
+      "firstSeenAt": "2026-12-27T11:57:46.299Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "42 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51070233"
+    },
+    {
+      "id": "a7f60aba24dc",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "firstSeenAt": "2026-12-27T11:57:46.299Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e54cd5bebe5f",
+      "title": "2027 – The Year of the Product Model",
+      "url": "https://svpg.com/2027-the-year-of-the-product-model",
+      "sourceId": "svpg",
+      "sourceName": "SVPG (Marty Cagan)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-26T18:48:05.000Z",
+      "firstSeenAt": "2026-12-27T11:57:46.299Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that... The post 2027 – The Year of the Product Model appeared first on Silicon Valley Product Group.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "209d3e29d40f",
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-26T17:32:50Z",
+      "firstSeenAt": "2026-12-27T11:57:46.299Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "68 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51063915"
+    },
     {
       "id": "dd8a7e0f9141",
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -122,6 +210,23 @@
       ],
       "tagMethod": "rules",
       "summary": "My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e1d75e375dd7",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "firstSeenAt": "2026-12-27T11:57:46.299Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
       "summaryBy": "feed"
     },
     {
