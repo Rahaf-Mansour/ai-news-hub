@@ -1,7 +1,259 @@
 {
   "month": "2026-12",
-  "count": 564,
+  "count": 579,
   "items": [
+    {
+      "id": "c4790e627aa4",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T13:02:52.000Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "pm",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "b5ded3646b57",
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T12:36:17Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "122 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51086611"
+    },
+    {
+      "id": "daa9afdc49cb",
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T03:57:44Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "60 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51081568"
+    },
+    {
+      "id": "8c2938359d34",
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T03:56:36Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "57 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51081563"
+    },
+    {
+      "id": "522784e822cb",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T02:37:09Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "309 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080871"
+    },
+    {
+      "id": "5837efec41d7",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T02:32:15Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "1967 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+      "id": "73b3b05399e7",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T01:04:18Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "155 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080089"
+    },
+    {
+      "id": "502c2948c8af",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T00:07:54Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "152 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079731"
+    },
+    {
+      "id": "e654acb34f3f",
+      "title": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+      "url": "https://tldr.tech/ai/2026-12-28",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "rules",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "594b78570a58",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-27T23:05:55Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "505 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079241"
+    },
+    {
+      "id": "21c0b61adaeb",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://sciencedaily.com/releases/2026/12/261220230524.htm",
+      "sourceId": "hn-testing",
+      "sourceName": "Hacker News · Testing",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-27T18:46:34Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "391 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51076855"
+    },
+    {
+      "id": "71aef398ebb3",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "865e9b7a1706",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-27T11:54:04.000Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "577c5aa62caf",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-27T10:05:56.000Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it…",
+      "summaryBy": "feed"
+    },
     {
       "id": "7a3ce2f4b986",
       "title": "Stryker – What is mutation testing?",
@@ -53,6 +305,23 @@
       ],
       "tagMethod": "source",
       "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e1353e6f7052",
+      "title": "2027 – The Year of the Product Model",
+      "url": "https://svpg.com/year-of-the-product-model",
+      "sourceId": "svpg",
+      "sourceName": "SVPG (Marty Cagan)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-26T18:48:05.000Z",
+      "firstSeenAt": "2026-12-28T14:42:00.753Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "In this article, I’m going to make a big prediction for 2027. But let me admit this up front: my prediction may just be wishful thinking. And further, it’s not the first year I’ve made this prediction. Yet even with those caveats, I do think there are some very meaningful signals in the market that... The post 2027 – The Year of the Product Model appeared first on Silicon Valley Product Group.",
       "summaryBy": "feed"
     },
     {
