@@ -1,7 +1,307 @@
 {
   "month": "2026-12",
-  "count": 579,
+  "count": 596,
   "items": [
+    {
+      "id": "6f243d75f71e",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-29T11:12:53Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "193 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51101985"
+    },
+    {
+      "id": "cd82208e8f56",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-29T07:17:37Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "61 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51100230"
+    },
+    {
+      "id": "a47400f60751",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude",
+        "se"
+      ],
+      "tagMethod": "rules",
+      "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "641ec1620bc5",
+      "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)",
+      "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude",
+      "sourceId": "embrace-the-red",
+      "sourceName": "Embrace The Red (Johann Rehberger)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-29T06:17:26.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude",
+        "fs"
+      ],
+      "tagMethod": "rules",
+      "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "35df7d19012b",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-29T05:03:20Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "55 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51099141"
+    },
+    {
+      "id": "02098b1a61cb",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-29T01:18:53Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude",
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "856 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51097445"
+    },
+    {
+      "id": "a5fb0366a88e",
+      "title": "You should be AI prototyping live in meetings.",
+      "url": "https://news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T23:45:21.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude",
+        "pm"
+      ],
+      "tagMethod": "rules",
+      "summary": "I timed Claude Code, Codex, Base44, Bolt, Antigravity and Magic Patterns on one real feature. Get a clickable prototype in under a minute, live in the meeting.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "e02d9597a6e6",
+      "title": "How to AI Prototype Live in a Meeting, with Dejan Krstic, ex-Group PM at Spotify",
+      "url": "https://news.aakashg.com/p/dejan-krstic-podcast",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T23:30:00.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "He builds a prototype while the stakeholder is still talking.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "1b17d853ef1c",
+      "title": "The Ultimate Guide to Managing a Team of Agents, with Rachel Dowling",
+      "url": "https://news.aakashg.com/p/rachel-dowling-podcast",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T23:15:00.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "She runs her business on a team of Grok Bots, and builds a new one live.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "7ae1d9b1257f",
+      "title": "How to Excel at AI Usage in 2027, with Ryan Glasgow, CEO of Sprig",
+      "url": "https://news.aakashg.com/p/ryan-glasgow-podcast",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T23:00:00.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "The five rungs of AI usage, and the four questions he screens every PM with.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "0ee1ce9f9388",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude?lang=en",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T20:39:57Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "502 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093899"
+    },
+    {
+      "id": "6d30b833ec75",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T20:36:56Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "1029 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+      "id": "237cbba1f2ab",
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-28T18:51:26Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "81 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51092266"
+    },
+    {
+      "id": "6ff2ea6564d8",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "url": "https://lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "sourceId": "lennys-newsletter",
+      "sourceName": "Lenny's Newsletter",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T16:01:03.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "1710eb37c656",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI blog",
+      "tier": "official",
+      "type": "news",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "08ce7faf7c62",
+      "title": "Put a time limit on every Cypress test with testTimeout",
+      "url": "https://cypress.io/blog/put-a-time-limit-on-every-cypress-test-with-testtimeout",
+      "sourceId": "cypress-blog",
+      "sourceName": "Cypress blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-28T15:40:16.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Cypress 16.6.0 adds testTimeout, a configuration option that fails a test once the test and its hooks run past a limit you choose. Learn how to set it, how hooks share the clock, and how to pick a value.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "fac814d7de66",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "firstSeenAt": "2026-12-29T13:48:59.100Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "summaryBy": "feed"
+    },
     {
       "id": "c4790e627aa4",
       "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
