@@ -1,7 +1,234 @@
 {
   "month": "2026-12",
-  "count": 618,
+  "count": 633,
   "items": [
+    {
+      "id": "30ad3e9051d1",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-31T08:50:46Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "604 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51130170"
+    },
+    {
+      "id": "e0dbd7b60689",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-31T06:33:49.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "559739f36e01",
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://hallattorneys.com/anthropic",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-31T06:05:19Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "51 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51129192"
+    },
+    {
+      "id": "d4e6b146874f",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://hallattorneys.com/dockets/anthropic",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-31T05:56:02Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "192 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51129158"
+    },
+    {
+      "id": "390e8a7e6904",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-31T04:22:03Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "272 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51128612"
+    },
+    {
+      "id": "c6b54fbaf2c4",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-31T01:14:32Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "556 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51127182"
+    },
+    {
+      "id": "98266243ee93",
+      "title": "Your Observability Stack Is Already a Test Dashboard",
+      "url": "https://webdriver.io/blog/2026/12/31/opentelemetry-test-results",
+      "sourceId": "webdriverio-blog",
+      "sourceName": "WebdriverIO blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "qa"
+      ],
+      "tagMethod": "source",
+      "summary": "Have you thought about using your OTel stack as a test management tool?",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "24f592463e8d",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-30T22:45:31.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "f77c2925b6a7",
+      "title": "Introducing Product Builder University.",
+      "url": "https://news.aakashg.com/p/product-builder-university",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-30T22:08:22.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "29 hands-on lessons on building products with AI, one project from first prompt to real users, and a certificate. The first lesson is free.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "fa79a2be66c5",
+      "title": "How the PM Role Becomes the Product Builder by 2030, with SC Moatti, Founder of Products That Count",
+      "url": "https://news.aakashg.com/p/sc-moatti-podcast",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-30T22:00:00.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "Why one person can now do the work of 12, and how the best CPOs think like investors.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "49c312667cd9",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "538 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51121955"
+    },
+    {
+      "id": "ec69a2bf5050",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "sourceId": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2026-12-30T16:11:37.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "edee93f30c08",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "sourceId": "github-blog",
+      "sourceName": "GitHub blog",
+      "tier": "official",
+      "type": "article",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "summaryBy": "feed"
+    },
     {
       "id": "4a05a257f6c3",
       "title": "Quoting Helen Toner",
@@ -107,6 +334,23 @@
       "summaryBy": "feed"
     },
     {
+      "id": "35f272691b2a",
+      "title": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+      "url": "https://tldr.tech/ai/2026-12-30",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
+      "summaryBy": "feed"
+    },
+    {
       "id": "c19e9894d10f",
       "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
       "url": "https://latent.space/p/dailygram",
@@ -174,6 +418,24 @@
       "tagMethod": "source",
       "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos…",
       "summaryBy": "feed"
+    },
+    {
+      "id": "f1fc6a75a13a",
+      "title": "How Postgres Gets Developed",
+      "url": "https://snowflake.com/en/blog/engineering/how-postgres-actually-gets-built",
+      "sourceId": "hn-fullstack",
+      "sourceName": "Hacker News · Full-stack",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-29T20:16:18Z",
+      "firstSeenAt": "2026-12-31T13:21:33.828Z",
+      "roles": [
+        "fs"
+      ],
+      "tagMethod": "source",
+      "summary": "83 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109285"
     },
     {
       "id": "deb5141cde3c",
