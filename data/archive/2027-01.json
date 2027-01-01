@@ -1,0 +1,57 @@
+{
+  "month": "2027-01",
+  "count": 3,
+  "items": [
+    {
+      "id": "a23dc080920b",
+      "title": "Becoming an AI Hacker and Breaking the Frontier",
+      "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier",
+      "sourceId": "embrace-the-red",
+      "sourceName": "Embrace The Red (Johann Rehberger)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2027-01-01T02:22:22.000Z",
+      "firstSeenAt": "2027-01-01T13:52:10.168Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "In November, I gave a keynote at Prompt2Pwn about how I got into hacking, how I use AI for security research, and what I learned from breaking agents powered by frontier models. NahamCon Live at Prompt2Pwn was the conference track at Prompt2Pwn in Oakland on November 20 and 21, 2026, alongside the live hacking and agent competitions.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "44ad8013e6c9",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5",
+      "sourceId": "latent-space",
+      "sourceName": "Latent Space",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2027-01-01T02:03:22.000Z",
+      "firstSeenAt": "2027-01-01T13:52:10.168Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "d0f2d87e00ed",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2027-01-01T01:39:12.000Z",
+      "firstSeenAt": "2027-01-01T13:52:10.168Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's…",
+      "summaryBy": "feed"
+    }
+  ]
+}
