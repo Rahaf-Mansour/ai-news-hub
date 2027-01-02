@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 642,
+  "count": 643,
   "items": [
     {
       "id": "289ee55cfadf",
@@ -124,6 +124,24 @@
       "summary": "329 points on Hacker News.",
       "summaryBy": "feed",
       "discussionUrl": "https://news.ycombinator.com/item?id=51137223"
+    },
+    {
+      "id": "c0031e9907d3",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2026-12-31T15:09:24Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "265 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51133791"
     },
     {
       "id": "30ad3e9051d1",

@@ -1,7 +1,112 @@
 {
   "month": "2027-01",
-  "count": 3,
+  "count": 10,
   "items": [
+    {
+      "id": "b7d6206bf57c",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2027-01-02T09:01:52.000Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "2ec1dc4de9c2",
+      "title": "Masterclass: How to Build Products for AI Agents",
+      "url": "https://news.aakashg.com/p/build-products-for-ai-agents",
+      "sourceId": "product-growth",
+      "sourceName": "Product Growth (Aakash Gupta)",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2027-01-02T02:40:19.000Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "pm"
+      ],
+      "tagMethod": "source",
+      "summary": "I ran almost 400 tests on Opus, Sonnet and Haiku. Here's how to build a product AI agents can use, get picked by them, and keep them coming back.",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "ca07ed9e350d",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "sourceId": "simon-willison",
+      "sourceName": "Simon Willison",
+      "tier": "editorial",
+      "type": "article",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "774bc38cec7a",
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2027-01-01T17:20:37Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "69 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51149095"
+    },
+    {
+      "id": "776a445a0991",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2027-01-01T16:38:30Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "322 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+      "id": "21f74f94fecf",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "sourceId": "hn-claude",
+      "sourceName": "Hacker News · Claude",
+      "tier": "community",
+      "type": "news",
+      "publishedAt": "2027-01-01T12:02:37Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "claude"
+      ],
+      "tagMethod": "source",
+      "summary": "426 points on Hacker News.",
+      "summaryBy": "feed",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51145835"
+    },
     {
       "id": "a23dc080920b",
       "title": "Becoming an AI Hacker and Breaking the Frontier",
@@ -51,6 +156,23 @@
       ],
       "tagMethod": "source",
       "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's…",
+      "summaryBy": "feed"
+    },
+    {
+      "id": "39e785b0829d",
+      "title": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+      "url": "https://tldr.tech/ai/2027-01-01",
+      "sourceId": "tldr-ai",
+      "sourceName": "TLDR AI",
+      "tier": "editorial",
+      "type": "news",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "firstSeenAt": "2027-01-02T12:30:26.416Z",
+      "roles": [
+        "se"
+      ],
+      "tagMethod": "source",
+      "summary": "",
       "summaryBy": "feed"
     }
   ]
